@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.1] — 2026-12-18
+
+### Added
+- Vault run, from the transcript of Mr Lore's video: trucks run from Chapter 3 but banks aren't worth it before vaults; wait for a guard to get out at the bank; garage doors as a way in; take out the vault guards, then the front registers; threaten lobby guards and customers so no one calls the police; a bank's listed take isn't a cap ($67,000 from a bank listed at $55,000); stash full bags and go back in; check the getaway car's boot space; if spotted, don't fight, go straight to the garage.
+
+### Changed
+- Fleeca Downtown conflict now cites the in-game card and the actual take. Sources credit Mr Lore's video directly; TweakTown's write-up covers the same tips.
+- Service worker cache `gta6-guide-2.6.1`.
+
 ## [2.6.0] — 2026-12-18
 
 ### Added
