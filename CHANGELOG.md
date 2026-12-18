@@ -3,6 +3,23 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.0] — 2026-12-18
+
+### Added
+- **Robberies › Vault run** (Chapter 4, locked before then): Gruppe Sechs armored vans loop between the vault banks in Downtown Vice City and Ocean Beach (three sources; Verified), with a link to Mr Lore's route maps at 0:46. Yasmani's $10,000 tip (two vans in pink; one creator says one tip a day, so save it for a second vault), gear (a suppressor for each character, sticky bombs, body armor), the stash-car garage swap (Verified: two sources), going as a pair for four bags, back or side doors, looting order (safe and lockboxes first, vault last), the guard's cart and one sticky bomb for every deposit box, the vault shutting if you're slow, and losing police underwater.
+- **Vault target** lists all eight vault banks and their takes (AlcastHQ); the take line is now "Eight vault banks, $65,000–$205,000 each".
+- **Money › What jobs pay:** Vault banks row (Chapter 4), and robbing a Gruppe Sechs truck on the road (sticky bomb on the rear doors at a red light).
+- **Loot & stash:** hold Triangle to scoop up a pile of loot. **Escape:** gym outfits are temporary too, and body armor removes jackets it can't fit over.
+- Text in the data can now carry links (`((label|https://…))`), opening in a new tab.
+- Known conflicts: Fleeca Downtown's take ($100,000–$150,000 per AlcastHQ vs. $25,000–$55,000 on one creator's map card).
+
+### Changed
+- **Throwaway outfits** are Verified (IGN, a creator and a widely upvoted tip agree): threaten a clothing-store cashier, put any outfit on, and change out of it anywhere.
+- Vault unlock now names Yasmani's optional mission *That's Where the Money Is...*, after *VCIA Takedown* (end of Chapter 4).
+- "Gruppe 6" corrected to Gruppe Sechs.
+- Removed the vault target's locker note; the Vault run card covers it.
+- Service worker cache `gta6-guide-2.6.0`.
+
 ## [2.5.0] — 2026-12-11
 
 ### Added

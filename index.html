@@ -587,10 +587,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         <li><b>Bash bars:</b> GTABoss fits them at One-Eyed Willie's, which this guide lists as Ultimate Edition only.</li>
         <li><b>Chapter 2 car buyer's request list:</b> six cars in GTABoss's money guide, seven on its Best Cars page.</li>
         <li><b>Scuttlebutt Drive garage:</b> free from a Chapter 1 mission, or bought (one source).</li>
+        <li><b>Fleeca Downtown's take:</b> AlcastHQ lists $100,000–$150,000 as a vault bank; one creator's map card showed $25,000–$55,000 (possibly without the vault).</li>
         <li><b>Wasted vs. Busted:</b> IGN says both cost the same (pocket cash plus a little checking); other guides list different losses for each.</li>
       </ul>
       <h4>Sources</h4>
-      <p>Garage: standout vehicle and garage lists from AlcastHQ; map links and Best Cars rankings, ratings, storage and registration costs from GTABoss; picks from GameSpot and Arekkz Gaming. Stealth tips from Sleepy Drago. Money plan, fences, car buyers, store takes, ATMs, hideouts and wanted-star states from GTABoss's money and wanted guides; star levels, heat icons and escaping from IGN's Wanted guide.</p>
+      <p>Garage: standout vehicle and garage lists from AlcastHQ; map links and Best Cars rankings, ratings, storage and registration costs from GTABoss; picks from GameSpot and Arekkz Gaming. Stealth tips from Sleepy Drago. Money plan, fences, car buyers, store takes, ATMs, hideouts and wanted-star states from GTABoss's money and wanted guides; star levels, heat icons and escaping from IGN's Wanted guide. Vault banks and takes from AlcastHQ's bank guide; vault-run tips from Sara (TikTok, via TweakTown) and AlcastHQ; armored truck route maps from Mr Lore (YouTube); loot and outfit tips from that video's comments.</p>
       <p>Also: allthings.how, gtabase, PC Gamer, GameSpot, gta6bible, Beebom, Insider Gaming, gamerfuzion, vulkk, Neon Lights Media, meowdb, Hazard (YouTube), keengamer, gamerblurb, Destructoid, TweakTown and others.</p>
       <p>Controls: change your scheme in game under Settings › Control Scheme. Default, Classic and Left-handed are the three presets, and buttons can't be rebound on console.</p>
     </details>
@@ -721,6 +722,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
       .replace(/\*(.+?)\*/g, '<i>$1</i>')
       .replace(/\{([a-z0-9]+)\}/g, function (_, t) { return chip(t); })
+      .replace(/\(\(([^|)]+)\|(https:\/\/[^)\s]+)\)\)/g, '<a href="$2" target="_blank" rel="noopener">$1 ↗</a>')
       .replace(/\[([^\]]+)\]/g, '<span class="mod">$1</span>');
   }
   // Data keeps 'r' (reported, one source) and 'u' (untested) apart; the page shows both as Unverified.
@@ -1044,7 +1046,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       { title: 'Unlock these first', conf: 'v', notes: [
         ['**Snap Gun:** from Yasmani in Chapter 3. Finish one of his jewelry jobs and bring him the piece. It picks locked doors without tripping their alarm: work {lstick} until the lock turns purple, then pump {r2}.', null, null, 3],
         ['**Dye Pack Jammer:** from Raul\'s crew in *Credit Check* (Chapter 3). Fences won\'t buy marked bills without it. That mission also opens payday loans and small banks.', null, null, 3],
-        ['**Vaults** open up after an optional mission at the very end of Chapter 4.', null, null, 4],
+        ['**Vaults** open up after Yasmani\'s optional mission *That\'s Where the Money Is...*, available once *VCIA Takedown* is done at the end of Chapter 4.', null, null, 4],
         ['**Kit:** a suppressor on every gun you\'ll use, masks (gun-store neckwear) and spare outfits in the trunk. Scope the target first: entrances, exits and security, and the building layout on the map.']
       ]},
       { title: 'The quiet robbery', conf: 'v', steps: [
@@ -1058,12 +1060,26 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         'Marked bills burst a dye pack if you go too far without the Jammer.',
         'A store you hit stays closed until the next in-game day (an hourglass on the minimap), and its take is lower for a while after.'
       ]},
+      { title: 'Vault run', conf: 'v', ch: 4, wide: true, notes: [
+        ['**Truck routes:** Gruppe Sechs armored vans loop on set routes between the vault banks in Downtown Vice City and Ocean Beach, so patrol those two areas. ((Route maps at 0:46 in Mr Lore\'s video|https://youtu.be/BU9A751qzEs?t=46))'],
+        ['Only Gruppe Sechs vans lead to vaults; other armored trucks can only be robbed on the road.', 'r'],
+        ['**Yasmani\'s tip** ($10,000) marks two vans in pink on the map. One creator says he gives only one a day, so find the first truck yourself and save the tip for a second vault straight after.', 'r'],
+        ['**Gear:** a suppressor for each of Jason and Lucia (they share guns but not attachments), sticky bombs and body armor.', 'r'],
+        ['**Stash car first:** park a van or SUV you own on a middle floor of a multistory garage near the routes, where helicopters can\'t see you swap clothes, bags and cars. Drive a fast car from the bank to it.'],
+        ['You can have two personal vehicles out at once, and anything in an unregistered stolen car is lost if you die or get busted.', 'r'],
+        ['**Go as a pair:** Jason and Lucia carry four bags between them, about what one vault fills.'],
+        ['**Get in:** most banks have a back or side door; the map marks entrances and exits as light rectangles inside restricted areas.', 'r'],
+        ['**Order:** follow the van and wait for its guard to open the vault. Find the safe code (security-room monitor, office whiteboard or a note), empty the safe and lockboxes, then step into the vault last: that trips the alarm.'],
+        ['In the vault, grab the marked bills on the guard\'s cart first; one sticky bomb in the middle opens every deposit box. Too slow, or guards alerted, and the vault shuts for good.', 'r'],
+        ['**Lose them:** besides the garage swap, ducking under a bridge or taking a boat and staying underwater until the stars drop works well. Five-star chases on land take a long time to shake.', 'r']
+      ]},
       { title: 'Escape', conf: 'v', notes: [
         ['**Park out of sight:** around the back, in an alley or a parking garage, so witnesses don\'t get your car.'],
         ['**Once you\'re out of sight:** mask off, change outfit and hat or glasses, and put long guns in the trunk. Wanted & heat › Losing them has the rest.'],
         ['**Splitting up, where sources conflict:** written guides say split Jason and Lucia when you\'re made, and whoever escapes keeps the bags; one creator says stay together once you\'re both in the car. Default: split if you\'re spotted on foot, stay together if you\'re already driving away clean.'],
         ['**Helicopter backup:** park one near the job as a second way out. You can\'t own or store aircraft.', 'v'],
-        ['**Throwaway outfits:** rob a clothing store and its racks switch to 3 temporary outfits. You wear one over your clothes and drop it anytime, even riding.', 'r'],
+        ['**Throwaway outfits:** threaten a clothing-store cashier and put on any outfit before you walk out. It counts as temporary: you wear it over your own clothes and can drop it anywhere, even riding, so you don\'t need the car to change.'],
+        ['Gym outfits work the same way, and putting on body armor removes jackets it can\'t fit over, which also changes your look.', 'r'],
         ['**Bikes** have no trunk wardrobe, but your weapon loadout still works from the back of the bike.', 'r'],
         ['**Getaway car:** a sporty sedan, pickup or SUV with 4+ trunk slots for stores, a van for banks. Specific picks are in Garage › Picks.', 'r']
       ]},
@@ -1073,6 +1089,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['Stash bags in a second car you own. The **Bravado DriveShaft Youga** van holds 10.', 'v'],
         ['Fast cars often have little or no trunk space. Jason\'s Kamacho holds 6 bags against 2–4 for most vehicles.', 'r'],
         ['**Stash bag pickup:** call the Vape & Smoke Shop from Contacts (in-game tip).', 'v'],
+        ['**Hold {triangle}** to scoop up a whole pile of loot instead of tapping it over and over.', 'r'],
         ['**Fence it yourself;** which fence pays best for what is under Money › Fences. Sending your partner with the **Fence Goods** order saves the drive but pays slightly less.'],
         ['A dark green map icon means a place you\'ve already hit; light green means fresh.', 'r']
       ]},
@@ -1103,10 +1120,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         R('#Small jewelry', 'The Jewelry Place $1,000–$10,000; All That Glitters $9,000–$20,000.'),
         R('#Large jewelry', 'Richardson $4,500–$12,000; Skala and Legendary Custom Jewelry $14,000–$25,000.'),
         R('#Small banks', '14 of them, $5,000–$45,000, from *Credit Check* (Chapter 3).', 'r', null, null, 3),
+        R('#Vault banks', 'Eight, $65,000–$205,000 each, from the end of Chapter 4 (see Robberies › Vault run). One creator\'s two-vault run paid $304,380 in marked bills.', 'r', null, null, 4),
         R('#ATMs', 'Usually $4,000–$10,000 in marked bills (see Robberies › ATMs).')
       ], notes: [
         ['Takes shown are for a store that hasn\'t just been robbed. **Safes** swing a run: one paid $1,051, a two-bundle safe $9,820. One stash bag fenced for $5,800.'],
-        ['**Gruppe 6 armored trucks** (Chapter 3) pay marked-bill pickups that go to a drop-off, not straight to your wallet.', 'r', null, 3]
+        ['**Gruppe Sechs armored trucks** (Chapter 3) pay marked-bill pickups that go to a drop-off, not straight to your wallet. On the road: stick a bomb on the rear doors, blow it at a red light and take the cash bag (the *A Classic Blitz Play* trophy).', 'r', null, 3]
       ]},
       { title: 'Fences', conf: 'r', rows: [
         R('#Brian\'s lockup', 'Narcotics, jewelry and marked bills all Very Low. Chapter 1.'),
@@ -1174,11 +1192,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       ['About 90 seconds before high-security cloud cameras alert police.', 'r'],
       ['Bank and payday loan alarms can\'t be switched off, and police come instantly (one creator; conflicts with the general "kill the alarm" step).', 'r']
     ]},
-    { tier: 'Vault', ch: 4, name: 'Large-bank vaults', take: 'Up to about $205,000 per large bank', notes: [
+    { tier: 'Vault', ch: 4, name: 'Large-bank vaults', take: 'Eight vault banks, $65,000–$205,000 each', notes: [
+      ['**The eight:** Lombank Downtown and Lombank Ocean Beach $135,000–$205,000; Fleeca VCIA and Fleeca Downtown $100,000–$150,000; Shorefront Ocean Beach $95,000–$140,000; Fleeca Ocean Beach and the second Lombank Ocean Beach $75,000–$135,000; Fleeca Tequesta $65,000–$110,000.', 'r'],
       ['**Can\'t be picked, drilled, coded or blown.** Follow an armored security truck and go in while its guard has the vault open. Stay back; a driver who sees you gets suspicious.'],
       ['After two payday loan jobs for Yasmani, he sells a tip on the next delivery for $10,000.'],
-      ['**Instant 4 stars**, with roadblocks, spike strips and helicopters. Rob the safe first, leave the vault for last, grab the bills you can see and go: about 30 seconds before police arrive.'],
-      ['Clearing every locker (shoot the ones Focus highlights, or one sticky bomb) costs time you likely don\'t have.', 'r']
+      ['**Instant 4 stars**, with roadblocks, spike strips and helicopters. Rob the safe first, leave the vault for last, grab the bills you can see and go: about 30 seconds before police arrive.']
     ]}
   ];
 
