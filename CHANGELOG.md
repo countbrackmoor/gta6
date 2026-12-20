@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.2] — 2026-12-19
+
+### Added
+- **Driving:** PS5 speed limiter: hold {r2} at the adaptive trigger's resistance point to cruise at about the area's speed limit (owner-tested).
+- **Gunplay:** a yellow hit marker on a knee or elbow shot means the enemy is out of the fight: can't attack, get up or alert others, and it doesn't count as violent toward your playstyle (owner-tested).
+- Service worker cache `gta6-guide-2.6.2`.
+
 ## [2.6.1] — 2026-12-18
 
 ### Added
