@@ -3,6 +3,12 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.3] — 2026-12-20
+
+### Changed
+- **Gunplay:** yellow hit marker note reworded: it doesn't push your Criminal Profile toward Violent, as long as you don't finish them off (was "doesn't count as violent toward your playstyle"; owner clarified the meaning).
+- Service worker cache `gta6-guide-2.6.3`.
+
 ## [2.6.2] — 2026-12-19
 
 ### Added
