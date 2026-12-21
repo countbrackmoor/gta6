@@ -485,8 +485,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     <h1>GTA 6 Field Guide</h1>
     <p class="sub">Everything you need to play GTA 6 the Red Dead way: controls and Focus, staying ahead of the cops, robberies that pay best when nobody sees you, and where the money is. Plus a Garage tracker for every standout vehicle and garage.</p>
     <div class="legend">
-      <span class="lbl">Confidence</span>
-      <span class="badge v">Verified</span>
+      <span class="lbl">Flagged when not confirmed</span>
       <span class="badge u">Unverified</span>
     </div>
     </div>
@@ -545,7 +544,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         <span class="ctl-lbl" id="lbl-conf">Show</span>
         <div class="seg" role="group" aria-labelledby="lbl-conf">
           <button type="button" data-conf="all" aria-pressed="true">Everything</button>
-          <button type="button" data-conf="verified" aria-pressed="false">Verified only</button>
+          <button type="button" data-conf="verified" aria-pressed="false">Hide unverified</button>
         </div>
       </div>
     </div>
@@ -579,7 +578,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     <details class="srcs">
       <summary>Sources, confidence and known conflicts</summary>
       <h4>Confidence</h4>
-      <p><b>Verified</b> means two or more independent sources agree, or it was checked in game (settings screens, in-game tips, hands-on testing). <b>Unverified</b> means one source or not yet tested. Each card carries one tag; a line inside it is tagged only when it differs. Switch Show to Verified only to hide unverified lines.</p>
+      <p>Only things that aren't confirmed are tagged. <b>Unverified</b> means one source or not yet tested in game. Anything untagged has two or more independent sources, or was checked in game (settings screens, in-game tips, hands-on testing). A whole card is tagged when everything in it is unverified; otherwise each unverified line is. Switch Show to Hide unverified to hide those lines.</p>
       <h4>Known conflicts</h4>
       <ul>
         <li><b>Splitting up after a robbery:</b> written guides say split Jason and Lucia when you're made; one creator says stay together once you're both in the car.</li>
@@ -728,10 +727,10 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   // Data keeps 'r' (reported, one source) and 'u' (untested) apart; the page shows both as Unverified.
   function isUnv(c) { return c === 'r' || c === 'u'; }
   function vis(c) { return state.conf === 'all' || !isUnv(c); }
+  // Only unconfirmed things get a tag; confirmed ones carry none.
   function badge(c) {
     if (state.conf === 'verified') return '';
-    return isUnv(c) ? '<span class="badge u">Unverified</span>'
-         : c === 'v' ? '<span class="badge v">Verified</span>' : '';
+    return isUnv(c) ? '<span class="badge u">Unverified</span>' : '';
   }
 
   // Story chapters. ch on an item: 0/absent = not story-linked; 1–5 = shown from that chapter;
@@ -772,6 +771,13 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Aim:** lower the aim assist strength or use free aim, and lean on Focus for precision.'],
         ['With aim assist on, firing point-blank auto-hits the enemy in front of you. Handy if you\'re caught off guard sneaking.', 'r'],
         ['**Also worth a look:** Aim Response Curve, Weapon Sway and the Dynamic minimap.']
+      ]},
+      { title: 'Also in the menus', conf: 'r', notes: [
+        ['**Simplified workouts** (Settings): one press per rep instead of timed mashing.', 'r'],
+        ['**Accessibility** (Settings › Gameplay › Accessibility): Accessible Combat (weaker enemies) and Reduced Vehicle Damage. Trophies stay on.', 'r'],
+        ['**Saves:** 15 manual slots (Pause › Game › Save Game; grayed out during missions). There\'s no mission replay, so save before a mission you might want to redo. Loading an older file can overwrite the autosave.', 'r'],
+        ['**Photo Studio** ({options} › {square}) saves to the PS5 Media Gallery; phone photos stay in the phone\'s Gallery.', 'r'],
+        ['**Cheats** (after the story): Progress › Cheats lists them, and most unlock through a challenge. Enter them on the phone while holding {l1}<+>{r1} plus a D-pad sequence. One active cheat turns off saving and trophies until you reload. GTA V phone numbers don\'t work.', 'r', null, 6]
       ]}
     ]},
 
@@ -800,7 +806,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         R('{touchpad}', 'Map'),
         R('{options}', 'Pause')
       ], notes: [
-        ['A **tap** of {right} detonates explosives, so hold it when you want the partner menu.']
+        ['A **tap** of {right} detonates explosives, so hold it when you want the partner menu.'],
+        ['**Tap {down}** for a status readout: what you\'re carrying and what it\'s worth, cash, the car\'s fuel, nitrous and engine health, and the time.', 'r'],
+        ['**Hold {l1}** to see what\'s in your stash bag and what it\'s worth.', 'r'],
+        ['You can **walk with the phone out**, and the radio and podcasts keep playing on foot through headphones.', 'r'],
+        ['**Two items in hand?** Pull out the phone to use one instantly and skip the animation.', 'r']
       ]}
     ]},
 
@@ -875,7 +885,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Melee knockouts on armed enemies:** 2 hits if they hold a pistol or SMG, 1 with a long gun, 1 if they\'re crouched or seated.', 'r'],
         ['**Partner sync shot:** tag two enemies and your partner shoots the second when you fire. If your partner sees you choking someone with another enemy close by, they take that one down.', 'r'],
         ['Molotovs alert enemies later than grenades or sticky bombs.', 'r'],
-        ['Breaking in through a garage door doesn\'t set off an alarm.', 'r']
+        ['Breaking in through a garage door doesn\'t set off an alarm.', 'r'],
+        ['**Cameras:** a green light means you\'re fine; red means you\'ve been caught (the camera heat icon). Shoot it before it turns red, or wipe the footage in the office. Round glass-dome cameras are often cloud-linked, so shoot those first.', 'r'],
+        ['**Clearing a crowd:** one creator drops a live animal (an iguana carried in the trunk) inside, then sets off a sticky bomb from 200–300 ft away to scatter the NPCs.', 'r']
       ]}
     ]},
 
@@ -906,6 +918,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['Ammu-Nation sells ammo and explosive refill packs you can use from the trunk on the go.', 'r'],
         ['**Trunk wardrobe:** outfits stored there let you change mid-chase and drop the clothing description.'],
         ['The trunk holds up to **5 outfits and 3 hats**.'],
+        ['**Pack the trunk** from a wardrobe: Saved Outfits › Add to Trunk. Wardrobes: Jason\'s bedroom cabinet and Lucia\'s closet at the Starlet Motel; store and gym changing rooms use clothes you own.', 'r'],
+        ['**Change how you wear things** (sleeves, hoodie up and so on) on the fly: inventory wheel, then {up} / {down}.', 'r'],
+        ['**Fire stations** are usually empty and have two first-aid boxes (adrenaline, Zombix).', 'r'],
+        ['**Hidden armory north of Hamlet:** a blue warehouse door opens after you switch characters several times beside it. Inside: guns, explosives, ammo, adrenaline and armor (one creator; chapter unclear).', 'r', null, 'x'],
+        ['**Permanent brass knuckles** ($85) and a baton at Big Shots in Hamlet, after a Chapter 4 mission.', 'r', null, 4],
         ['**Open carry:** NPCs notice a drawn weapon. Holster when you walk around; pistols stay concealed.']
       ]},
       { title: 'Weapon wheel', conf: 'v', rows: [
@@ -925,10 +942,18 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Close the ring, then drink the shake.** Quitting a set early wastes the effort: keep going until the fitness ring closes and the Fitness app logs the session. Then drink a protein shake or eat a protein bar straight away to lock in the gains and shorten the wait for your next workout window (roughly once per in-game day).'],
         ['**Work out together:** when Jason and Lucia train side by side, the partner you aren\'t controlling finishes their own session automatically and earns the same progress, so you never grind it twice.'],
         ['**Train for free** at Jason\'s house from Chapter 1; no gym membership needed.'],
+        ['A **gym membership** is about $600 (map › Activities › Fitness; e.g. Venus Fitness, southeast Vice Beach).', 'r'],
+        ['**Weights:** squeeze both triggers fast and release slowly; which exercise you pick doesn\'t matter.', 'r'],
         ['**Sleep:** skipping it for a couple of days slows health and stamina refill, and the characters visibly look worn out.'],
         ['**Diet:** overeating adds weight, and it shows. Food and drink give short buffs on top of your trained base: protein bars and soda for stamina, coffee and tea for Focus.'],
         ['**Check stats:** {touchpad} › Jason & Lucia › pick a character › scroll down.'],
         ['The phone\'s **Fitness** app shows your stats and logs each workout.']
+      ]},
+      { title: 'Side activities', conf: 'r', wide: true, notes: [
+        ['**Fishing:** Focus shows schools of fish. Hold {l2} to grip, {r2} to cast, work the lure with {rstick}, press {r2} on Hook Fish, then hold {lstick} against the pull and spin {rstick} to reel in. Anchor a boat from the vehicle menu. Lures from $56 at Chuck\'s Tackle & Shot; a free Candy Cane Lure sits in a house southwest of Ambrosia.', 'r'],
+        ['**Scuba:** after Kenton\'s *Island Dreams* and his follow-up call, borrow his boat and gear free for wreck dives. Use the Metal Detector from the wheel, hold {l2} and swim toward green; sell finds to Kenton.', 'r', null, 1],
+        ['**Ultimate Edition:** PTT Youngin$ Compound (raid it for items and contraband) and the Classic Car Collection (find and restore cars) unlock through the story.', 'r'],
+        ['**Clear the map fog** from the air: fly a Bottcher Duster crop duster in south-to-north strips (*The Goodtime State* trophy). They spawn at Southpoint Airfield (north of Jason\'s house), the Mariana County airstrip and the central Kelly County strip. Mile Zero Air Station is an instant 4 stars. Budget 4–5 hours and manual-save after each region.', 'r']
       ]}
     ]},
 
@@ -936,7 +961,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       { title: 'Talking to people', conf: 'v', notes: [
         ['Holster first (with a gun out, {l2} aims), face the person and **hold {l2}**. Prompts appear on the face buttons: **greet, taunt or provoke, defuse**. They vary by person and situation, so read the prompt.'],
         ['NPCs remember and react. A badly chosen line can start a fight, and bystanders may step in during a crime.'],
-        ['**Animals:** dogs and cats give Pet / Scold / Study prompts. Dangerous animals such as alligators and tigers don\'t.']
+        ['**Animals:** dogs and cats give Pet / Scold / Study prompts. Dangerous animals such as alligators and tigers don\'t.'],
+        ['**Mugging:** aim at a pedestrian and press {triangle}.', 'r'],
+        ['Film a cop beating someone with your phone and they stop and leave, or turn on you.', 'r']
       ]},
       { title: 'Jason & Lucia', conf: 'v', rows: [
         R('{l2}', 'Address your partner'),
@@ -948,6 +975,8 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       ], notes: [
         ['Free switching unlocks after **Breakfast Run** (Chapter 2).', null, null, 2],
         ['The relationship has 4 levels. Time together (dates, gym, pool, kayaking, robbing as a pair) raises it; ignoring texts lowers it.'],
+        ['**Affection:** tap {square} near your partner for a peck or side hug, hold it for a long hug. At relationship 4/4 they kiss.', 'r'],
+        ['More relationship points: take a **selfie** together (phone prompt when they\'re close), chat in the car from the {up} prompts, or let them drive to clear map fog (you get lore talk too; quick-save first, since they can drive into gang territory).', 'r'],
         ['Handing bags over sometimes glitches and the bag vanishes; switching characters to keep looting is safer (one creator).', 'r']
       ]}
     ]},
@@ -967,6 +996,10 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Speed limiter (PS5):** press {r2} only to the point where the adaptive trigger pushes back and hold it there. You cruise at about the area\'s speed limit, which helps you stay out of trouble with the police. It needs trigger resistance, so it doesn\'t apply to Xbox controllers.'],
         ['**Vehicle menu:** hold {left} (listed on the Control Scheme screen).', 'r'],
         ['Pushing a flipped car or beached boat upright.', 'u'],
+        ['**Gas station repairs** (pump › Services › Repair) fix the body only; engine damage stays. For a full repair use a Pay \'n\' Spray, a mod shop or the Scooter Bros app.'],
+        ['Reset a flipped car while in Focus: it rights itself just as fast, with the world slowed.', 'r'],
+        ['Gate buttons next to the driver\'s door can be pressed from inside the car.', 'r'],
+        ['**Ghost-ride:** do a burnout ({l2}<+>{r2}) and double-tap {triangle}; the car keeps going without you. Stick a bomb on it to distract a gang hideout or pull police onto them.', 'r'],
         ['Owning, registering and storing cars, plus every standout vehicle and garage: see the **Garage** tab at the top.']
       ]},
       { title: 'Auto-drive: the cinematic ride', conf: 'v', steps: [
@@ -975,6 +1008,14 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         'Press {options} for the cinematic view.',
         'Hold {circle} to start auto-drive. {r2} / {l2} change speed; hold {down} to exit.',
         'Optional: Settings › Gameplay › **Auto Drive › Unrestricted** so it works in more situations.'
+      ]},
+      { title: 'Getting around', conf: 'r', notes: [
+        ['**Fast travel:** call Paradise Taxi (Contacts) or use the RydeMe app. In the car, hold {l2} on the driver, then {triangle} to skip the ride for $100 on top of the fare. Taxis take pocket cash; RydeMe charges BuckMe. Buses and trains have Skip Journey along the route.', 'r'],
+        ['Robbing the taxi driver at the end gets your fare back, but the taxi company bans you. RydeMe drivers carry only a few dollars.', 'r'],
+        ['**Trains** carry orange containers you can cut open and loot, and hopping one is a way to lose the police.', 'r'],
+        ['**Tow trucks** often carry rare modded cars: pull the driver out, climb onto the bed, start the car and unhook it.', 'r'],
+        ['**Car meet** by the Vice City Ferris wheel, usually in the afternoon: modified cars to steal and register.', 'r'],
+        ['**Street races:** accept an NPC\'s challenge and the driver confronts you at the finish, so you can take their car. To win, hang back until about 90% and hit nitrous at the second-to-last checkpoint.', 'r']
       ]}
     ]},
 
@@ -1031,7 +1072,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Map arrow:** a black ring around it means you\'re hidden, white means you\'re being chased. It also shows how much noise you\'re making. Break line of sight mid-fight to slip back into stealth.', 'r'],
         ['Firing an **unsuppressed** gun while police are searching shows them exactly where you are.', 'r'],
         ['**Split up as a distraction:** hold {right}, then press {triangle}. Your partner texts when they\'re clear to meet back up.', 'r'],
-        ['In a parked car, duck to hide with {circle}. Laying low anywhere (a bar, a meal, a safehouse) works while the search runs down.', 'r']
+        ['In a parked car, duck to hide with {circle}. Laying low anywhere (a bar, a meal, a safehouse) works while the search runs down.', 'r'],
+        ['**Multistory parking garages** turn white stars light gray. Climb a few floors, Slim Jim a parked car, start it, kill the engine and hold {circle} to hide. Elevators (garages, hotels) buy time too.', 'r'],
+        ['Cleared your appearance but a cop tells you to leave? Talk to defuse it; running starts a pursuit.', 'r']
       ]}
     ]},
 
@@ -1063,6 +1106,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         'Loot goes in stash bags (2 each, 4 for the pair) and is worth nothing until you fence it.',
         'Marked bills burst a dye pack if you go too far without the Jammer.',
         'A store you hit stays closed until the next in-game day (an hourglass on the minimap), and its take is lower for a while after.'
+      ], notes: [
+        ['**Bring your partner:** press {triangle} on a robbery\'s map icon to invite them. Medium- and high-security jobs are built for two.', 'r'],
+        ['Gruppe Sechs armored trucks are white and green, and Focus shows the trail line they\'re driving.', 'r', null, 3]
       ]},
       { title: 'Vault run', conf: 'v', ch: 4, wide: true, notes: [
         ['**Truck routes:** Gruppe Sechs armored vans loop on set routes between the vault banks in Downtown Vice City and Ocean Beach, so patrol those two areas. ((Route maps at 0:46 in Mr Lore\'s video|https://youtu.be/BU9A751qzEs?t=46))'],
@@ -1086,7 +1132,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Splitting up, where sources conflict:** written guides say split Jason and Lucia when you\'re made, and whoever escapes keeps the bags; one creator says stay together once you\'re both in the car. Default: split if you\'re spotted on foot, stay together if you\'re already driving away clean.'],
         ['**Helicopter backup:** park one near the job as a second way out. You can\'t own or store aircraft.', 'v'],
         ['**Throwaway outfits:** threaten a clothing-store cashier and put on any outfit before you walk out. It counts as temporary: you wear it over your own clothes and can drop it anywhere, even riding, so you don\'t need the car to change.'],
-        ['Gym outfits work the same way, and putting on body armor removes jackets it can\'t fit over, which also changes your look.', 'r'],
+        ['Gym outfits work the same way, and putting on body armor removes jackets it can\'t fit over, which also changes your look.'],
         ['**Bikes** have no trunk wardrobe, but your weapon loadout still works from the back of the bike.', 'r'],
         ['**Getaway car:** a sporty sedan, pickup or SUV with 4+ trunk slots for stores, a van for banks. Specific picks are in Garage › Picks.', 'r']
       ]},
@@ -1096,7 +1142,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['Stash bags in a second car you own. The **Bravado DriveShaft Youga** van holds 10.', 'v'],
         ['Fast cars often have little or no trunk space. Jason\'s Kamacho holds 6 bags against 2–4 for most vehicles.', 'r'],
         ['**Stash bag pickup:** call the Vape & Smoke Shop from Contacts (in-game tip).', 'v'],
-        ['**Hold {triangle}** to scoop up a whole pile of loot instead of tapping it over and over.', 'r'],
+        ['**Hold {triangle}** to scoop up a whole pile of loot instead of tapping it over and over.'],
         ['**Fence it yourself;** which fence pays best for what is under Money › Fences. Sending your partner with the **Fence Goods** order saves the drive but pays slightly less.'],
         ['A dark green map icon means a place you\'ve already hit; light green means fresh.', 'r']
       ]},
@@ -1107,6 +1153,8 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Pull it:** reverse until the cable hooks (an Unhook prompt appears), then floor it, easing off and pulling again until it rips loose. Police are alerted the moment it comes free, so plan your route; open roads beat downtown.'],
         ['**Crack it:** drag and bash it until it breaks, or unhook it somewhere open, move the truck away and use a sticky bomb. If your truck blows up, the stash bags inside are gone. Shoot or stomp the cash boxes open.'],
         ['**Payout:** usually $4,000–$10,000 in marked bills, as little as $700–$1,200 if only one or two boxes drop. Your truck holds several bags, so chain a few before you fence.'],
+        ['**Fastest pull:** stick a bomb on the ATM before you winch it, rip it out, blow it straight away, loot and leave. Police arrive about 30 seconds later.', 'r'],
+        ['Small ATMs inside stores can\'t be pulled but can be shot open for a little cash.', 'r'],
         ['**Before the Jammer**, ATM bills can carry dye packs. Drag the ATM near a fence that buys marked bills before you crack it, and sell straight away.'],
         ['Later in Chapter 3, after his jewelry jobs, **Yasmani marks cash-heavy ATMs** on your map, and his back room sells sticky bombs. A pickup with a winch is often parked behind his place.', 'r', null, 3]
       ]}
@@ -1134,13 +1182,14 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         ['**Gruppe Sechs armored trucks** (Chapter 3) pay marked-bill pickups that go to a drop-off, not straight to your wallet. On the road: stick a bomb on the rear doors, blow it at a red light and take the cash bag (the *A Classic Blitz Play* trophy).', 'r', null, 3]
       ]},
       { title: 'Fences', conf: 'r', rows: [
-        R('#Brian\'s lockup', 'Narcotics, jewelry and marked bills all Very Low. Chapter 1.'),
-        R('#Donnie\'s trailer', 'Narcotics Low; jewelry and bills Very Low. Chapter 1.'),
-        R('#Dunk\'s Trailer', 'Narcotics and jewelry Low; bills Very Low.', 'r', null, null, 2),
-        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot.', 'r', null, null, 3),
-        R('#Yasmani', 'Jewelry and bills **High**; narcotics Medium. Pays cash on the spot, and more jobs for him raise his rates.', 'v', null, null, 3)
+        R('#Brian\'s lockup', 'Narcotics, jewelry and marked bills all Very Low. South Key Lento, after *Lab Fees*; gone after Chapter 1.'),
+        R('#Donnie\'s trailer', 'Narcotics Low; jewelry and bills Very Low. Key Lento; gone after Chapter 1.'),
+        R('#Dunk\'s Trailer', 'Narcotics and jewelry Low; bills Very Low. South Port Gellhorn, after *Slam Dunk*.', 'r', null, null, 2),
+        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot. La Perle.', 'r', null, null, 3),
+        R('#Yasmani', 'Jewelry and bills **High**; narcotics Medium. Pays cash on the spot, and more jobs for him raise his rates. Little Cuba, after *Boobie Time*.', 'v', null, null, 3)
       ], notes: [
         ['The early fences take goods through a drop box and pay after.'],
+        ['In Chapter 1 fence money arrives in Jason\'s mailbox; later it goes straight to BuckMe. Narcotics come from the 39 gang operations (yellow on the map).', 'r'],
         ['From Chapter 3, split runs by loot: narcotics to Tyrone, jewelry and bills to Yasmani.', 'r', null, 3],
         ['**Yasmani\'s one-off requests:** Diamond Ring $9,000, Buffalo Skull Chain $6,300, Amethyst Necklace $4,700, each paid once on delivery.', 'r', null, 3]
       ]},
@@ -1482,13 +1531,12 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     if (k.charAt(0) === '#') return '<span class="chip lbl">' + esc(k.slice(1)) + '</span>';
     return rich(k.replace(/<\+>/g, '\u0001')).replace(/\u0001/g, '<span class="plus">+</span>');
   }
-  // One tag per card: items only get their own tag when it differs from the card's
-  // (an Unverified line in a Verified card, or a Verified line in an Unverified card).
+  // A card is tagged Unverified only when everything shown in it is unverified (CC = 'r');
+  // otherwise each unverified line carries its own tag.
   var CC = null, curSec = 'x';
   function ib(c) {
-    if (state.conf === 'verified') return '';
-    if (isUnv(CC)) return c === 'v' ? badge('v') : '';
-    return isUnv(c) ? badge(c) : '';
+    if (state.conf === 'verified' || isUnv(CC)) return '';
+    return badge(c);
   }
   function renderRows(rows) {
     return '<div class="rows">' + rows.map(function (r) {
@@ -1522,8 +1570,10 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     var stepsOk = c.steps && vis(c.conf);
     if (!rows.length && !notes.length && !stepsOk && !c.ladder) return locked.length ? stubCard(c.title, locked[0], c.wide) : (hidden ? '<article class="card' + (c.wide ? ' wide' : '') + '"><h3><span>' + esc(c.title) + '</span></h3>' + hidNote(hidden) + '</article>' : '');
     var key = curSec + '|' + c.title, folded = !!state.fold[key];
-    CC = c.conf;
-    var h = '<article class="card' + (c.wide ? ' wide' : '') + '"><h3><button type="button" class="ctog" data-fold="' + esc(key) + '" aria-expanded="' + !folded + '"><span>' + esc(c.title) + '</span></button>' + badge(c.conf) + '</h3><div class="cbody' + (folded ? ' fold' : '') + '">';
+    var shown = rows.map(function (r) { return eff(r.c); }).concat(notes.map(function (n) { return eff(n[1]); }));
+    if (stepsOk) shown.push(c.conf);
+    CC = shown.length && shown.every(isUnv) ? 'r' : 'v';
+    var h = '<article class="card' + (c.wide ? ' wide' : '') + '"><h3><button type="button" class="ctog" data-fold="' + esc(key) + '" aria-expanded="' + !folded + '"><span>' + esc(c.title) + '</span></button>' + badge(CC) + '</h3><div class="cbody' + (folded ? ' fold' : '') + '">';
     if (c.ladder) h += renderLadder();
     if (rows.length) h += renderRows(rows);
     if (stepsOk) h += renderSteps(c.steps);
@@ -1910,8 +1960,10 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     ['**Advanced-tracker** cars can be registered later, around Randy\'s questline in Chapter 4.', 'r', null, 4],
     ['Every registered car needs a free garage spot. Garages you buy hold one car each.', 'v'],
     ['**Scan first:** WAiNK shows a car\'s lock, tracker, value and registration cost.', 'v'],
+    ['**To scan:** hold {up}, then hold {r1} on the car and read the Tracker line.', 'r'],
     ['**Slim Jim** comes from the Moses mission in Chapter 2.', 'v', null, 2],
     ['The **Key Cloner** comes from Randy in Chapter 3, for cars that need a key clone.', 'v', null, 3],
+    ['The Key Cloner looks like normal phone use, so bystanders don\'t react (the Slim Jim makes them call 911). Only the tracker, or the owner standing right there, sets things off.', 'r', null, 3],
     ['An **advanced tracker** reports the car\'s position to police unless you\'re moving fast.', 'r'],
     ['Wasted or Busted in a personal car sends it to the impound. Scooter Bros gets it back for a fee, or you can steal it back.', 'v'],
     ['You can\'t register or store aircraft.', 'v'],
@@ -1930,7 +1982,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     R('#Pay \'n\' Spray', 'Untracked and standard-tracker cars, usually $2,500–$4,000 or more, up to a daily limit (one creator says three cars).', 'r', null, null, 3)
   ];
   var BUYER_NOTES = [
-    ['In Chapter 3, an advanced-tracker car that isn\'t on the Wish List has no buyer yet.', 'r', null, 3]
+    ['In Chapter 3, an advanced-tracker car that isn\'t on the Wish List has no buyer yet.', 'r', null, 3],
+    ['**Where to look for Randy\'s cars:** the luxury dealership near your house (clone a key and drive out through the glass), the dark-blue houses on the middle islands (rare cars and watches, about 1–2 hours to clear), and sports cars parked along Vice City Beach.', 'r', null, 3],
+    ['**Two cars in one Randy run:** clone both, have your partner wait in one, take the other and tell them to follow. Only the lead car\'s tracker counts, so give your partner the tracked car. If you get out, they get out too, so restart the follow.', 'r', null, 3]
   ];
   // [id, car, where, listing price]. Listing prices; a sale can come in lower.
   var MOSES = [
@@ -1980,7 +2034,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     var h = '<div class="vrow' + (got ? ' got' : '') + (cant ? ' cant' : '') + '">';
     h += '<div class="cks"><label class="ck"><input type="checkbox" data-found="' + v.id + '"' + (got ? ' checked' : '') + '> Found</label>';
     h += v[2] === 'a' ? '' : '<label class="ck"><input type="checkbox" data-kept="' + v.id + '"' + (state.kept[v.id] ? ' checked' : '') + '> Kept</label>';
-    h += '</div><div><div class="vname">' + esc(v[1]) + '<span class="tag">' + TYPES[v[2]] + '</span>' + edTag(v[6]) + (v[8] === 'v' && state.conf !== 'verified' ? '<span class="badge v">Verified</span>' : '') + '</div>';
+    h += '</div><div><div class="vname">' + esc(v[1]) + '<span class="tag">' + TYPES[v[2]] + '</span>' + edTag(v[6]) + (v[8] !== 'v' && !got ? badge('r') : '') + '</div>';
     h += '<div class="vwhere"><b>' + esc(v[3]) + '</b> · ' + esc(v[4]) + '</div>';
     if (v[9]) h += '<div class="vnote">' + esc(v[9]) + '</div>';
     h += '</div>' + (v[5] ? '<a class="vmap" href="' + GB + v[5] + '" target="_blank" rel="noopener" aria-label="' + esc(v[1]) + ' on the GTABoss map">Map ↗</a>' : '<span class="vmap none" title="No GTABoss page yet">No map</span>');
@@ -2052,7 +2106,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     var h = '';
     h += '<section class="section" id="g-picks"><div class="sec-head"><h2><span class="num">G1</span>Picks</h2></div><p class="intro">Vehicles that earn their spot for robberies, then the best car for each job. Full locations are in the list below; ticks there count here too. Rankings and ratings: <a href="https://www.gtaboss.gg/gta-6/best-cars" target="_blank" rel="noopener">GTABoss Best Cars</a>.</p><div class="grid">' + renderCard({ title: 'Worth grabbing early', conf: 'v', wide: true, notes: pickNotes }) + renderCard({ title: 'Best car for each job', conf: 'r', wide: true, notes: JOBS }) + '</div>' + renderBest() + '</section>';
     h += '<section class="section" id="g-standouts"><div class="sec-head"><h2><span class="num">G2</span>Standout vehicles</h2></div>';
-    h += '<p class="intro">All 281 one-of-a-kind vehicles, in the game\'s own 25 sets. Tick <b>Found</b> when you\'ve driven one and <b>Kept</b> once it\'s registered. Locations come from one guide site, so treat them as Unverified unless marked Verified; your own Found ticks count as checked. Story vehicles past your chapter are locked.</p>';
+    h += '<p class="intro">All 281 one-of-a-kind vehicles, in the game\'s own 25 sets. Tick <b>Found</b> when you\'ve driven one and <b>Kept</b> once it\'s registered. Locations come from one guide site, so most are tagged Unverified; the tag drops off once you tick Found. Story vehicles past your chapter are locked.</p>';
     h += '<div class="own" role="group" aria-labelledby="lbl-own"><span class="ctl-lbl" id="lbl-own">I own</span>' + ['ue', 'gtap', 'pre'].map(function (k) { return '<button type="button" class="pill" data-own="' + k + '" aria-pressed="' + state.own[k] + '">' + EDS[k] + '</button>'; }).join('') + '</div>';
     h += '<div class="filters"><input type="search" id="soQ" placeholder="Search name, area or place" aria-label="Search standout vehicles" value="' + esc(gf.q) + '">';
     h += '<select id="soType" aria-label="Vehicle type"><option value="">All types</option>' + Object.keys(TYPES).map(function (k) { return '<option value="' + k + '"' + (gf.type === k ? ' selected' : '') + '>' + TYPES[k] + 's</option>'; }).join('') + '</select>';
@@ -2196,7 +2250,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     var ch = state.chapter === 'all' ? 'All' : state.chapter ? 'Ch ' + state.chapter : 'Story?';
     var bits = [ch];
     if (view !== 'garage') { bits.push(state.platform === 'ps' ? 'PS' : 'Xbox'); if (state.scheme !== 'default') bits.push(state.scheme === 'classic' ? 'Classic' : 'Lefty'); }
-    if (state.conf === 'verified') bits.push('Verified');
+    if (state.conf === 'verified') bits.push('No unverified');
     document.getElementById('tbSum').innerHTML = '<b>' + esc(bits[0]) + '</b>' + (bits.length > 1 ? ' · ' + esc(bits.slice(1).join(' · ')) : '');
     tbMore.setAttribute('aria-label', 'Settings: ' + bits.join(', '));
   }

@@ -9,8 +9,23 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Body › Upkeep:** "Close the ring, then drink the shake": finish the set until the fitness ring closes and the Fitness app logs it, then have protein straight away to lock in gains and shorten the wait for the next workout window (about once per in-game day) (owner-tested).
 - **Body › Upkeep:** working out together: the partner you aren't controlling finishes their own session and earns the same progress (owner-tested).
 
+- **Settings:** new "Also in the menus" card: Simplified workouts, Accessibility options, 15 save slots and no mission replay, Photo Studio, post-story cheats (Chapter 6 lock). Unverified.
+- **Controls › D-pad:** tap D-pad Down status readout, hold L1 for bag contents and value, walking with the phone, radio on foot, phone out to skip a consume animation. Unverified.
+- **Stealth:** camera light colors and dome cameras; crowd-clearing trick. Unverified.
+- **Gear:** packing outfits into the trunk and wardrobe locations, wear-style changes on the fly, fire-station first-aid boxes, the hidden Hamlet armory (chapter unconfirmed lock), Big Shots brass knuckles (Chapter 4 lock). Unverified.
+- **Body:** gym membership price and weights technique; new "Side activities" card (fishing controls and lures, Kenton's scuba dives, Ultimate Edition activities, crop-duster map-fog route). Unverified.
+- **People:** mugging, filming cops, partner affection, selfies, car chat and partner driving for relationship points. Unverified.
+- **Driving:** gas station repairs fix the body only (owner-tested); reset a flipped car in Focus, gate buttons from the car, ghost-riding. New "Getting around" card: taxi/RydeMe fast travel and skip, robbing taxi drivers, trains, tow trucks, the car meet, street-race challenges. Unverified unless noted.
+- **Wanted › Losing them:** multistory garages and elevators; talking down a cop. Unverified.
+- **Robberies:** inviting your partner from the map icon, armored truck colors and Focus trail (Chapter 3), the fastest ATM pull and in-store ATMs. Unverified.
+- **Money › Fences:** each fence's location and unlock mission; Chapter 1 mailbox payments; narcotics sources.
+- **Garage:** WAiNK scan controls, the Key Cloner doesn't alarm bystanders, where to find Randy's cars, two-car Randy runs. Unverified.
+- Sources: Caspahz and IceManIsaac videos, gta6.laftel.io. Every unverified addition is also on the owner's in-game checks sheet.
+
 ### Changed
-- **Body › Upkeep:** the Fitness app line is now Verified (owner saw it log workouts) and notes that it logs each session.
+- **Confidence labels:** the Verified badge is gone. Only unconfirmed things are tagged Unverified; untagged means confirmed. A card is tagged when everything in it is unverified, otherwise each unverified line is. Standout vehicles show Unverified until ticked Found. The Show filter reads "Hide unverified" (stored value unchanged, so no schema bump). Hero legend, Sources panel and Garage intro reworded to match.
+- **Robberies:** Hold Triangle to scoop loot and gym outfits/body armor are now confirmed (owner-tested).
+- **Body › Upkeep:** the Fitness app line is now confirmed (owner saw it log workouts) and notes that it logs each session.
 - Service worker cache `gta6-guide-2.6.4`.
 
 ## [2.6.3] — 2026-12-20
