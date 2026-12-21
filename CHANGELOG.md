@@ -6,7 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [2.6.5] — 2026-12-21
 
 ### Added
-- **Body › Side activities:** hurricanes unlock through Freddie's hidden Strangers & Freaks mission *Retest Freddie's Defenses* (North Leonard County, north-west Lake Leonida): break in twice; stay or leave, both unlock hurricanes; Stay pays $10,000; both give his Dubsta; what hurricanes do. Unlock-focused, no walkthrough. Sources: owner's video summary, PowerPyx, AlcastHQ (they differ on which entrance comes first and on the chapter, so neither is stated).
+- **Body › Side activities:** hurricanes unlock through Freddie's hidden Strangers & Freaks mission *Retest Freddie's Defenses* (North Leonard County, north-west Lake Leonida): break in twice; stay or leave, both unlock hurricanes; Stay pays $10,000; both give his Dubsta; what hurricanes do. Unlock-focused, no walkthrough: first entry by the water-tower ladder, second by whatever tall vehicle is nearby. Chapter 2 lock (owner's call where sources differ). Sources: owner's video summary, PowerPyx, AlcastHQ.
 
 ### Changed
 - **Garage › Standouts:** Benefactor Freddie's Dubsta location now names Freddie's bunker garage and the mission; no longer tagged Unverified.
