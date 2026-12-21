@@ -27,6 +27,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Robberies:** Hold Triangle to scoop loot and gym outfits/body armor are now confirmed (owner-tested).
 - **Body › Upkeep:** the Fitness app line is now confirmed (owner saw it log workouts) and notes that it logs each session.
 - Service worker cache `gta6-guide-2.6.4`.
+- Redeployed: the first GitHub Pages build of this release failed on a GitHub API 503 and its re-run stalled in the queue (no content change).
 
 ## [2.6.3] — 2026-12-20
 
