@@ -3,6 +3,16 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.4] — 2026-12-21
+
+### Added
+- **Body › Upkeep:** "Close the ring, then drink the shake": finish the set until the fitness ring closes and the Fitness app logs it, then have protein straight away to lock in gains and shorten the wait for the next workout window (about once per in-game day) (owner-tested).
+- **Body › Upkeep:** working out together: the partner you aren't controlling finishes their own session and earns the same progress (owner-tested).
+
+### Changed
+- **Body › Upkeep:** the Fitness app line is now Verified (owner saw it log workouts) and notes that it logs each session.
+- Service worker cache `gta6-guide-2.6.4`.
+
 ## [2.6.3] — 2026-12-20
 
 ### Changed
