@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.6.5] — 2026-12-21
+
+### Added
+- **Body › Side activities:** hurricanes unlock through Freddie's hidden Strangers & Freaks mission *Retest Freddie's Defenses* (North Leonard County, north-west Lake Leonida): break in twice; stay or leave, both unlock hurricanes; Stay pays $10,000; both give his Dubsta; what hurricanes do. Unlock-focused, no walkthrough. Sources: owner's video summary, PowerPyx, AlcastHQ (they differ on which entrance comes first and on the chapter, so neither is stated).
+
+### Changed
+- **Garage › Standouts:** Benefactor Freddie's Dubsta location now names Freddie's bunker garage and the mission; no longer tagged Unverified.
+- Service worker cache `gta6-guide-2.6.5`.
+
 ## [2.6.4] — 2026-12-21
 
 ### Added
