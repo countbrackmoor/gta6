@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.2.0] — 2026-12-22
+
+### Added
+- Fun Stuff: all 34 luxury watches (IGN; unverified except the Kaleidoscope watch), replacing the single-watch card.
+- Garage › Owning cars: the Chapter 3 apartment's two free parking spots (unverified).
+- Service worker cache `gta6-guide-4.2.0`.
+
 ## [4.1.0] — 2026-12-22
 
 ### Added
