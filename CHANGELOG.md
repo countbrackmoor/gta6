@@ -3,6 +3,18 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.1.0] — 2026-12-22
+
+### Added
+- **Unlocks (Chapter 3):** Del Rio garage and Vanessa's Growler (laptop answers and code; do it as Lucia, unverified), 1010 murals (Cheetah and Southside garage; post timing and train photo unverified), Halifax's statue side story (watch, cash, Hustler '32; spare him).
+- **Fun Stuff:** Chapter 3 Unique weapons (Monty's 1922 pistol, missable; four more unverified), the Crowex Octane 'Kaleidoscope' watch on Casanova Island, all 17 tattoo magazines (unverified, IGN) and all 14 hairstyle magazines (Polygon and IGN).
+- Unlocks and Fun Stuff cards can carry a fold-out list (`list`), used for the magazine and weapon lists.
+- Snap Gun: do one of Yasmani's jobs first, then the rest quietly (unverified).
+
+### Changed
+- Garage: the Progen Royal Ruby Emerus is in a mansion on Vespucci Island (owner's in-game check; was Rialto Islands).
+- Service worker cache `gta6-guide-4.1.0`.
+
 ## [4.0.0] — 2026-12-22
 
 ### Added

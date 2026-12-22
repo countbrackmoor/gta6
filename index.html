@@ -426,6 +426,10 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
 .thbar select { -webkit-appearance: none; appearance: none; font: 600 12px/1 var(--f-ui); color: var(--text); background: var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23999' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 8px center / 9px 6px; border: 1px solid var(--line); border-radius: 6px; padding: 6px 24px 5px 8px; min-height: 28px; }
 .thbar select:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 html:not([data-th="eighties"]) .hero[data-h="eighties"], html:not([data-th="road"]) .hero[data-h="road"], html:not([data-th="vacation"]) .hero[data-h="vacation"], html:not([data-th="manual"]) .hero[data-h="manual"] { display: none !important; }
+
+  .u-list { margin-top: .6rem; }
+  .u-list summary { cursor: pointer; font-weight: 700; font-size: .9em; padding: .3rem 0; }
+  .u-list ul.notes { margin-top: .4rem; }
 </style>
 <style data-theme="road" media="not all">
 :root {
@@ -2195,7 +2199,8 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     { id: 'snap-gun', name: 'Snap Gun', kind: 'Tool', ch: 3,
       gets: 'Pick locked doors without tripping their alarm.',
       where: 'Yasmani, Little Cuba', when: 'Chapter 3', how: 'After *Boobie Time*, finish one of Yasmani\'s three jewelry jobs and bring him the piece.',
-      src: [['Beebom', 'https://beebom.com/how-to-get-snap-gun-gta-6/']], see: [['Robberies › Tools you need', '#robbery']] },
+      src: [['Beebom', 'https://beebom.com/how-to-get-snap-gun-gta-6/']], see: [['Robberies › Tools you need', '#robbery']],
+      notes: [['Do one of the three jobs first, collect the Snap Gun, then do the other two quietly.', 'r']] },
     { id: 'dye-jammer', name: 'Dye Pack Jammer', kind: 'Tool', ch: 3,
       gets: 'Marked bills from banks and payday loan stores survive the dye packs, so fences buy them. The same mission opens **banks and payday loan stores** as targets.',
       where: 'Karim, at Raul\'s crew hideout', when: 'Chapter 3', how: 'Story mission *Credit Check* (after *Crosstown Traffic*).',
@@ -2218,6 +2223,28 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       gets: 'Drop stolen goods at any garage you own and pick which fence buys them, instead of driving to the fence.',
       where: 'Your garages', when: 'Chapter 3', how: 'Unlocking Yasmani as a fence.',
       src: [['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/'], ['IceManIsaac (YouTube)', 'https://youtu.be/4WutklK2SS4'], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
+    { id: 'del-rio-garage', name: 'Del Rio garage and Vanessa\'s Growler', kind: 'Garage', ch: 3,
+      gets: 'A free one-car garage with Vanessa\'s pink Growler inside, already yours.',
+      where: 'Vanessa\'s laptop in your Chapter 3 apartment; the garage is on Del Rio Boulevard by Auntie\'s Place, La Perle', when: 'Chapter 3, before *The Cartel Heist*',
+      how: 'Answer the laptop\'s three questions **Muffins**, **Queen** and **15**, read the message from Unknown, then enter **92665** on the garage keypad.',
+      src: [['gtadb', 'https://gtadb.io/gta-6/guides/chapter-3-missables'], ['The Click', 'https://www.theclick.gg/gta-6-chapter-3-missables/'], ['Sparkz GTA (YouTube)', 'https://youtu.be/KwnQu-GnuRg']], see: [['Garage › Garages', '#g-garages']],
+      notes: [['Missable: you lose the apartment, and the laptop, after *The Cartel Heist*.'],
+        ['Do it as Lucia: some players say Jason sometimes can\'t register the car or garage.', 'r']] },
+    { id: 'murals-1010', name: '1010 murals: Cheetah and garage', kind: 'Garage', ch: 3,
+      gets: 'The custom 1010 Cheetah and a free one-car garage.',
+      where: 'Five murals around Vice City; the garage is Southside Storage in Salton, north of Slator Towing', when: 'Chapter 3, after *Dealer\'s Choice*',
+      how: 'Open the @1010 Grotti collab post in Snapmatic, then photograph all five 1010 murals with the normal phone camera (not WAiNK). When 1010 messages you, enter **1010** at Southside Storage.',
+      src: [['gtadb', 'https://gtadb.io/gta-6/guides/chapter-3-missables'], ['The Click', 'https://www.theclick.gg/gta-6-chapter-3-missables/'], ['Sparkz GTA (YouTube)', 'https://youtu.be/KwnQu-GnuRg']], see: [['Garage › Garages', '#g-garages']],
+      notes: [['Missable: the post disappears as the story moves on (players report around 46–55% completion), so open it right after *Dealer\'s Choice*.', 'r'],
+        ['The last mural needs a second photo: wait for the train with the street art and photograph it as it passes.', 'r']] },
+    { id: 'halifax', name: 'Halifax\'s statue (Dubious Provenance)', kind: 'Side story', ch: 3,
+      gets: 'Benedict Halifax\'s Crowex Octane watch, about $2,500 in cash and jewelry, and a Hustler \'32 hot rod you can register.',
+      where: 'The bronze statue in a bag in your Chapter 3 apartment closet; Evelyn Andrews Antiques, Capri', when: 'Chapter 3, before the chapter ends',
+      how: 'Take the statue to the antiques shop and let Halifax value it (trust him). Follow it through until you catch him; he takes you to his storage unit.',
+      src: [['gtadb', 'https://gtadb.io/gta-6/guides/chapter-3-missables'], ['The Click', 'https://www.theclick.gg/gta-6-chapter-3-missables/'], ['Sparkz GTA (YouTube)', 'https://youtu.be/KwnQu-GnuRg']],
+      notes: [['Missable: leave him until Chapter 4 and parts 2 and 3 are gone. Turned him down? An optional objective lets you call him back.'],
+        ['The watch is only offered in the first deal.', 'r'],
+        ['Spare him at the end: killing him hurts your Criminal Profile.']] },
     { id: 'vaults', name: 'Bank vaults', kind: 'Feature', ch: 4,
       gets: 'Vault runs at the big banks.',
       where: 'Yasmani; the mission starts at Cafe Orquidea, Ocean Beach', when: 'Chapter 4', how: 'Yasmani\'s optional mission *That\'s Where the Money Is...*, once *VCIA Takedown* is done.',
@@ -2261,7 +2288,65 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       src: [['rockit14tv reel', 'https://www.instagram.com/reel/DgxXBmeMH04/'], ['VGC', 'https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/'], ['Gfinity', 'https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife']],
       needs: [['Scuba diving', '#u-scuba']],
       notes: [['Sources disagree on what the keypad needs. VGC says you also have to photograph Marcus Fielding\'s email at Poppers Convenience in Watson Bay; Gfinity says the BURG email is enough; commenters on the reel say they skipped both.', 'r'],
-        ['Go at night: fewer guards, and being seen brings the police.']] }
+        ['Go at night: fewer guards, and being seen brings the police.']] },
+    { id: 'ch3-unique-weapons', name: 'Chapter 3 Unique weapons', kind: 'Weapon', ch: 3,
+      gets: 'One-off variants of normal guns.',
+      where: 'Chapter 3 hideouts and missions', when: 'Chapter 3',
+      how: 'Pick them up. Only Monty\'s pistol is known to be missable; hideout loot comes once but no source says it expires.',
+      src: [['Sparkz GTA (YouTube)', 'https://youtu.be/KwnQu-GnuRg'], ['The Click', 'https://www.theclick.gg/gta-6-chapter-3-missables/']],
+      list: [['Monty\'s 1922 pistol (gold)', '*The Missing Link*: on the photo-room floor after you knock Monty out. Missable', 'v'],
+        ['Golden AK-47s', 'Same fight: lying around the room', 'r'],
+        ['Unique pistol', 'Chatfield Storage and Logistics hideout: upstairs room (safe code 580)', 'r'],
+        ['Unique LMG', 'The yellow container in the Raul\'s crew supercar mission: climb up during or after it', 'r'],
+        ['Unique assault rifle', 'The Royal Ruby Emerus mansion on Vespucci Island', 'r']] },
+    { id: 'kaleidoscope-watch', name: 'Crowex Octane \'Kaleidoscope\' watch', kind: 'Accessory', ch: 3,
+      gets: 'A rare sapphire-and-gold watch you can wear.',
+      where: 'White-and-green villa on Rialto Cswy, north shore of Casanova Island: upstairs bedroom, on the round table by the balcony',
+      when: 'Chapter 3 (needs the Snap Gun)',
+      how: 'Break in around the back with the Snap Gun and go upstairs. A gold watch icon shows when you\'re close.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Luxury_Watches'], ['Sparkz GTA (YouTube)', 'https://youtu.be/KwnQu-GnuRg']],
+      notes: [['One of 34 luxury watches. A collectible card is in the same house.', 'r']] },
+    { id: 'tattoo-magazines', name: 'Tattoo magazines (17)', kind: 'Tattoo', ch: 0, conf: 'r',
+      gets: 'A tattoo for each of Jason and Lucia per magazine, under Award at most tattoo shops.',
+      where: 'All over Leonida, mostly camps and abandoned spots', when: 'No chapter listed',
+      how: 'Scan the magazine with WAiNK (hold {up} for the phone, then {r1}). Your phone pings when one is close.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/All_Tattoo_Magazines'], ['TheGamer (names)', 'https://www.thegamer.com/grand-theft-auto-6-tattoo-magazine-where-to-find-location-guide/']],
+      list: [['Circles of Hell Skull', 'Port Gellhorn, Gellhorn Ave: red ledge by the side door of the Welcome to the Hellhole house'],
+        ['The Tower Tarot / The High Priestess Tarot', 'Abandoned observatory off Moonstone Hwy, North Kelly County: on the ground-floor mattress'],
+        ['Vice City Monster Sculpture', 'Washington Beach: by a broken chair under the Flamingo Pkwy bridge, near the Neptune Rises sculpture'],
+        ['Zombie Deer', 'Benson Rentals, Grayson: under the desk (see the Pet Cemetery card)', 'v'],
+        ['The Bridge to Enlightenment', 'Camp under the river bridge between Frogswater and Gellhorn: between two tents'],
+        ['Graffiti Point', 'Fire watchtower in Mount Kalaga National Park: work table at the top'],
+        ['Humanatee / Seductive Mermaid', 'Catalan Key, warehouse by the Oceanarium: back of the storage room'],
+        ['Home Street Home', 'Homeless camp off Butternut Rd, Gellhorn: in front of an old camper'],
+        ['Glide or Die Hovercraft', 'Southernmost Sandbars island: between two lawn chairs by the hovercraft crash'],
+        ['Backyard Wrestler Belt / Luchadora', 'Hamlet, Grisette Ave: couch by the backyard wrestling ring'],
+        ['Men from Mars / Women from Venus', 'Ambrosia, Cedar St: lawn chair outside the spaceship house'],
+        ['The Freedom Raft', 'Permit Keys, middle island: wooden platform on the north beach'],
+        ['Fairyland Forest Gnome', 'Railroad by SR-37, south-west Lummox County: on top of an abandoned camper with a blue chair'],
+        ['Even Death Can’t Part Us / One Life, One Love', 'East Mount Kalaga, off Forest Mill Rd: blanket by a mattress at a small camp'],
+        ['Tee’d Off Dino', 'Abandoned Dino Golf on SR-32, Frogswater: middle table on the back patio'],
+        ['Beached Cargo', 'Featherstone Islands: open blue container on the beach by the capsized cargo ship'],
+        ['Wandering Cowboy / Wandering Cowgirl', 'Abandoned church in Bonanza: on a pew']] },
+    { id: 'hair-magazines', name: 'Hairstyle magazines (14)', kind: 'Hair', ch: 0,
+      gets: 'Seven hairstyles for each of Jason and Lucia, under Magazine Styles at any hairdresser.',
+      where: 'Houses and hotel rooftops, mostly around Vice City', when: 'No chapter listed',
+      how: 'Scan the magazine with WAiNK (hold {up} for the phone, then {r1}). Lucia\'s are Dazzle, Jason\'s are Mane.',
+      src: [['Polygon', 'https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/'], ['IGN', 'https://www.ign.com/wikis/gta-6/All_Hairstyles_Magazines']],
+      list: [['Lucia · Lilac-brown 90s beachy waves', 'Starlet Motel pool (your Chapter 2 safehouse): under a chair'],
+        ['Lucia · High bun & MyMy clip', 'Capri, Coconut Cove Ct: upstairs in a mansion, on a stool'],
+        ['Lucia · Ear web buzz cut', 'Hamlet, Grisette Ave: living-room table of a house'],
+        ['Lucia · Floral bun & wavy framing', 'In House studio, south Decor District: storage room (break in at the back)'],
+        ['Lucia · Rose high twin buns', 'La Perle, Mirimar Dr: apartment 05 (San4San gang nearby)'],
+        ['Lucia · Pixie cut', 'Albany Hotel roof, Washington Beach: by the small hot tub (south maintenance entrance)'],
+        ['Lucia · Spiky bun & framing', 'Annabelle Hotel & Suites roof, Thompson Ave (service door on the south-west side)'],
+        ['Jason · Platinum undercut mullet', 'Port Gellhorn, Ignatius Rd and Gellhorn Ave: upper balcony, under a lawn chair'],
+        ['Jason · Red braided cornrows top knot', 'Key Lento, Dolphin Dr: roof of the round hotel on the shore'],
+        ['Jason · Light blonde wavy spikes', 'Catalan Key, Ocean Sound Rd: poolside lounger behind the mansion'],
+        ['Jason · Green-red buzz cut', 'Southside: alley between Mrs. B’s and Phil’s Ammu-Nation'],
+        ['Jason · Blonde-brown side part curtains', 'The Emerald rooftop, Ocean Beach: by the pool'],
+        ['Jason · Rainbow leopard buzz cut', 'Bayside park by the water: chess table under the gazebo'],
+        ['Jason · Rose buzz cut', 'Balsero, NW 25th Pl and NW 26th St: blue house, living-room table (back sliding door is unlocked)']] }
   ];
   var U_GROUPS = [[0, 'Any chapter'], [1, 'Chapter 1'], [2, 'Chapter 2'], [3, 'Chapter 3'], [4, 'Chapter 4'], [5, 'Chapter 5'], [6, 'After the story'], ['x', 'Chapter not confirmed']];
   var TABS = {
@@ -2291,7 +2376,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     [0, "Piccia Dragon Gate Furia", "c", "Vice Beach", "Y Hotel", "piccia-dragon-gate-furia", "", 0, "r", ""],
     [0, "Progen Honeycomb Emerus", "c", "Vice City", "Dolos Exotic Car Rental", "progen-honeycomb-emerus", "", 0, "v", "Advanced tracker; needs a Key Cloner. May need a reload to spawn. Purple Drank and Royal Ruby skip the tracker."],
     [0, "Progen Purple Drank Emerus", "c", "Vice City", "Waxman Island, near car thieves", "progen-purple-drank-emerus", "", 0, "v", "No tracker; about $29,900 to register, half a street Emerus."],
-    [0, "Progen Royal Ruby Emerus", "c", "Vice City", "Drug lord's home on Rialto Islands", "progen-royal-ruby-emerus", "", 0, "v", "No tracker; about $29,900 to register, half a street Emerus."],
+    [0, "Progen Royal Ruby Emerus", "c", "Vice City", "Mansion on Vespucci Island", "progen-royal-ruby-emerus", "", 0, "v", "No tracker; about $29,900 to register, half a street Emerus."],
     [0, "Shitzu Typhoon Squalo", "o", "Vice Beach", "Edition reward", "shitzu-typhoon-squalo", "ue", 0, "r", ""],
     [0, "Truffade Andrew Node's Thrax", "c", "Vice Beach", "Luxury residence on Starfish Island", "truffade-andrew-node-s-thrax", "", 0, "v", "Highest top speed in the game (GameSpot, GTABoss). No tracker; about $70,000 to register against $100,000 for a street Thrax. Scan the ten No Flusher tags in Vice Beach to open its garage."],
     [1, "Annis Chameleon Elegy", "c", "Vice Beach", "Behind condos in Ocean Beach", "annis-chameleon-elegy", "", 0, "r", ""],
@@ -2814,9 +2899,16 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     var h = '<article class="card unl' + (got ? ' got' : '') + '" id="' + pre + '-' + u.id + '"><h3><span>' + esc(u.name) + '</span>' + badge(CC) + '</h3>' +
       '<div class="u-meta"><span class="tag">' + esc(u.kind) + '</span><label class="ck"><input type="checkbox" data-got="' + u.id + '"' + (got ? ' checked' : '') + '> Got it</label></div>' +
       '<dl class="u-f">' + f.map(function (x) { return '<dt>' + x[0] + '</dt><dd>' + x[1] + '</dd>'; }).join('') + '</dl>' +
-      renderNotes((u.notes || []).filter(function (n) { return vis(n[1] || u.conf); })) + '</article>';
+      renderNotes((u.notes || []).filter(function (n) { return vis(n[1] || u.conf); })) + renderUList(u) + '</article>';
     CC = null;
     return h;
+  }
+  function renderUList(u) {
+    if (!u.list) return '';
+    var items = u.list.filter(function (x) { return vis(x[2] || u.conf); });
+    if (!items.length) return '';
+    return '<details class="u-list"><summary>Show all ' + items.length + '</summary><ul class="notes inline">' +
+      items.map(function (x) { return '<li><b>' + esc(x[0]) + '</b>: ' + rich(x[1]) + ib(x[2]) + '</li>'; }).join('') + '</ul></details>';
   }
   function uShown(u) {
     if (!vis(u.conf)) return false;
