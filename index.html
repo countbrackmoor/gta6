@@ -1306,22 +1306,26 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
   function R(k, a, c, cl, d, ch) { return { k: k, a: a, c: c, cl: cl, d: d, ch: ch }; }
 
   var SECTIONS = [
-    { id: 'settings', title: 'Before you start: settings', nav: 'Settings', intro: 'Set these once for the RDR2 feel.', cards: [
-      { title: 'Recommended', conf: 'v', wide: true, notes: [
-        ['**Control scheme: Default.** Run on a stick click, as in RDR2. Settings › Control Scheme cycles Default, Classic and Left-handed.'],
+    { id: 'settings', title: 'Before you start: settings', nav: 'Settings', intro: 'Worth a look before you play.', cards: [
+      { title: 'Quick Tips', conf: 'v', wide: true, notes: [
+        ['**Motion Blur 0, Camera Shake off** (Display › Visual Effects; Camera › Comfort). The game runs at 30fps, so blur smears every quick turn.'],
+        ['**Aim feels laggy?** Lower the right-stick deadzone (Controller › Controller Features, default 4) one step at a time until the camera creeps on its own, then go back up one.'],
         ['**Auto Drive: Unrestricted** (Gameplay tab).'],
-        ['**Minimap:** shrink or hide it and navigate by {down} plus the cinematic camera.'],
-        ['**Camera:** turn down camera shake and motion blur (motion blur strength is a listed setting).'],
-        ['**Aim:** lower the aim assist strength or use free aim, and lean on Focus for precision.'],
         ['With aim assist on, firing point-blank auto-hits the enemy in front of you. Handy if you\'re caught off guard sneaking.', 'r'],
-        ['**Also worth a look:** Aim Response Curve, Weapon Sway and the Dynamic minimap.']
-      ]},
-      { title: 'Also in the menus', conf: 'r', notes: [
         ['**Simplified workouts** (Settings): one press per rep instead of timed mashing.', 'r'],
         ['**Accessibility** (Settings › Gameplay › Accessibility): Accessible Combat (weaker enemies) and Reduced Vehicle Damage. Trophies stay on.', 'r'],
         ['**Saves:** 15 manual slots (Pause › Game › Save Game; grayed out during missions). There\'s no mission replay, so save before a mission you might want to redo. Loading an older file can overwrite the autosave.', 'r'],
         ['**Photo Studio** ({options} › {square}) saves to the PS5 Media Gallery; phone photos stay in the phone\'s Gallery.', 'r'],
         ['**Cheats** (after the story): enter them on the phone while holding {l1}<+>{r1} plus a D-pad sequence. One active cheat turns off saving and trophies until you reload. GTA V phone numbers don\'t work. ((How to unlock|#u-cheats))', 'r', null, 6]
+      ]},
+      { title: 'Aiming feels off?', conf: 'v', notes: [
+        ['Change one thing at a time and test it on a quiet street before a fight. Sensitivity and acceleration sliders run 0–14 (default 7).'],
+        ['**A small nudge does nothing, then it jumps:** lower the right-stick deadzone. If the camera drifts with your thumb off, go up one step.'],
+        ['**The reticle takes too long to get up to speed:** raise Aim Acceleration (Look Acceleration for turning without aiming).'],
+        ['**You overshoot targets:** lower Aim Sensitivity, or switch Aim Response Curve to Standard or Precision.'],
+        ['**It feels sticky or drags across people:** lower Aim Assist Strength (it still works on Free Aim). Slides off them: raise it.'],
+        ['**Targeting** (Gameplay › Combat): Free Aim has no pull; Partial nudges you toward a target when you aim, then lets go; Lock-On pulls to a vital spot and holds until you push the stick hard.'],
+        ['**Lock-On or Partial not grabbing?** Let go of {l2} and press it again with the reticle near the target; sweeping across people while already aiming only slows the reticle.', 'r']
       ]}
     ]},
 

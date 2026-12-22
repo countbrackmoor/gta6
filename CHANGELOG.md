@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.3.0] — 2026-12-22
+
+### Added
+- Settings › **Aiming feels off?**: if-this-then-that fixes for deadzone, acceleration, sensitivity, response curve, aim assist strength and targeting modes.
+
+### Changed
+- Settings: the "Recommended" card is gone; its useful lines (Motion Blur 0 and Camera Shake off, Auto Drive, the point-blank tip) plus a deadzone tip moved into **Quick Tips** (formerly "Also in the menus"). Dropped the control-scheme, minimap and vague aim suggestions; the intro no longer pitches an RDR2 feel.
+- Service worker cache `gta6-guide-4.3.0`.
+
 ## [4.2.0] — 2026-12-22
 
 ### Added
