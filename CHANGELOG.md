@@ -3,6 +3,12 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.0.1] — 2026-12-22
+
+### Changed
+- Header map link now opens MapGenie's GTA 6 map (mapgenie.io/grand-theft-auto-6/maps/leonida) instead of GTABoss's (owner's preference). Per-car "Map ↗" links in the Garage still point to GTABoss.
+- Service worker cache `gta6-guide-3.0.1`.
+
 ## [3.0.0] — 2026-12-22
 
 ### Added
