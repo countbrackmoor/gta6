@@ -1,18 +1,38 @@
 {
   "id": "./",
-  "name": "GTA 6 Field Guide",
-  "short_name": "GTA 6 Guide",
-  "description": "Fan field guide for GTA 6: controls, Focus, stealth, wanted heat, robberies, an Unlocks tracker, Fun Stuff, and a Garage tracker for standout vehicles and garages.",
+  "name": "GTA VI Guide",
+  "short_name": "GTA VI Guide",
+  "description": "GTA VI Guide (Greetings from Vice City): a fan guide to GTA 6 controls, Focus, stealth, wanted heat and robberies, with an Unlocks tracker, Fun Stuff, a Garage tracker and four looks.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#160a2c",
-  "theme_color": "#160a2c",
+  "background_color": "#f1e4c8",
+  "theme_color": "#f1e4c8",
   "icons": [
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

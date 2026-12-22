@@ -1,8 +1,8 @@
-// GTA 6 Field Guide — service worker
+// GTA VI Guide — service worker
 // Page: network-first (3.5 s timeout) so updates land when online; cached copy when offline.
 // Same-folder files and the shared ../nav.js: cache-first. Google Fonts: stale-while-revalidate.
-// Anything else (GTABoss map links) is not intercepted.
-const CACHE = 'gta6-guide-3.0.1';
+// Anything else (MapGenie / GTABoss map links) is not intercepted.
+const CACHE = 'gta6-guide-4.0.0';
 // PNG icons are cached on first use, so a missing file can't block install.
 const SHELL = ['./', './manifest.webmanifest', './icons/icon.svg'];
 

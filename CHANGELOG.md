@@ -1,7 +1,22 @@
-# Changelog — GTA 6 Field Guide
+# Changelog — GTA VI Guide (formerly GTA 6 Field Guide)
 
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [4.0.0] — 2026-12-22
+
+### Added
+- **Theme menu** (top right, every tab): four looks over the same content. **Vacation** (default): a vintage large-letter postcard, "Greetings from Vice City", with cream pages, stamp section numbers, postmark chapter headings, rubber-stamp Unverified tags and an airmail stripe. **Road Trip**: a "Welcome to Leonida" state sign over green highway exit-sign tabs. **80's**: the original synthwave beach, glow included. **Retro Game Manual**: a 16-bit-era manual cover with a pixel-art beach and thick outlined pages.
+- Move-demo comic panels and locked-item labels follow the theme (Not yet / Road closed / Locked; Unlocks chapters as Stop / Exit / Stage).
+
+### Changed
+- **Name:** "GTA VI Guide" (browser tab, installed app, Notion). The "Field Guide" tab is now **Mechanics**; the search box says "Search mechanics".
+- New app icon and favicon (postcard stamp); manifest colors follow Vacation.
+- The "Unverified" disclaimer is gone from the header in every theme (owner's call); the tags on individual lines stay.
+- Storage schema 7: adds `theme`; older saves start on Vacation and keep everything else.
+- iPhone: the tab bar no longer leaves an empty gap above itself (the status-bar padding now only applies while the bar is pinned).
+- Service worker cache `gta6-guide-4.0.0`.
+- The unreleased Mile Zero branch is retired; its road-sign look lives on as the Road Trip theme.
 
 ## [3.0.1] — 2026-12-22
 
