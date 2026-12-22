@@ -227,6 +227,8 @@ ol.demo-steps li.cur::before { background: var(--pink); color: #22062e; border-c
 .tb-head .views { flex: 0 0 auto; }
 .tb-more { min-width: 0; flex: 0 1 auto; overflow: hidden; }
 #tbSum { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 760px) { .tb-head .views { flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 2px; } .tb-head .views::-webkit-scrollbar { display: none; } .tb-more { flex: 0 0 auto; } }
+@media (max-width: 480px) { .tb-head .views { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); padding-right: 22px; } }
 @media (max-width: 360px) { .tb-head .views { gap: 4px; } .tb-head .views a { padding: 11px 7px; font-size: 11px; letter-spacing: .02em; } .tb-more { padding: 0 8px; } }
 .topbar.open .tb-car { transform: rotate(180deg); }
 
@@ -521,6 +523,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       <nav class="views" aria-label="View">
         <a href="#guide-top" data-view="guide">Field Guide</a>
         <a href="#unlocks" data-view="unlocks">Unlocks</a>
+        <a href="#fun" data-view="fun">Fun Stuff</a>
         <a href="#garage" data-view="garage">Garage</a>
       </nav>
       <button type="button" class="tb-more" id="tbMore" aria-expanded="false" aria-controls="tbPanel"><span id="tbSum"></span><span class="tb-car" aria-hidden="true">▾</span></button>
@@ -574,6 +577,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   </div>
   <main id="guide"></main>
   <main id="unlocks" hidden></main>
+  <main id="fun" hidden></main>
   <main id="garage" hidden></main>
   <section class="appbox" id="appBox" aria-labelledby="appTitle">
     <img src="icons/icon.svg" alt="" width="56" height="56">
@@ -605,6 +609,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       </ul>
       <h4>Sources</h4>
       <p>Garage: standout vehicle and garage lists from AlcastHQ; map links and Best Cars rankings, ratings, storage and registration costs from GTABoss; picks from GameSpot and Arekkz Gaming. Stealth tips from Sleepy Drago. Money plan, fences, car buyers, store takes, ATMs, hideouts and wanted-star states from GTABoss's money and wanted guides; star levels, heat icons and escaping from IGN's Wanted guide. Vault banks and takes from AlcastHQ's bank guide; vault-run tips and armored truck route maps from Mr Lore's “You've Been Robbing Banks WRONG” (YouTube), plus TweakTown's write-up of the same tips and AlcastHQ; loot and outfit tips from that video's comments.</p>
+      <p>Unlocks and Fun Stuff name their sources on each entry, and only list a source we're sure carries that information.</p>
       <p>Also: allthings.how, gtabase, PC Gamer, GameSpot, gta6bible, Beebom, Insider Gaming, gamerfuzion, vulkk, Neon Lights Media, meowdb, Hazard (YouTube), keengamer, gamerblurb, Destructoid, TweakTown and others.</p>
       <p>Controls: change your scheme in game under Settings › Control Scheme. Default, Classic and Left-handed are the three presets, and buttons can't be rebound on console.</p>
     </details>
@@ -1201,8 +1206,8 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       { title: 'Fences', conf: 'r', rows: [
         R('#Brian\'s lockup', 'Narcotics, jewelry and marked bills all Very Low. South Key Lento, after *Lab Fees*; gone after Chapter 1.'),
         R('#Donnie\'s trailer', 'Narcotics Low; jewelry and bills Very Low. Key Lento; gone after Chapter 1.'),
-        R('#Dunk\'s Trailer', 'Narcotics and jewelry Low; bills Very Low. South Port Gellhorn. ((How to unlock|#u-fence-dunk))', 'r', null, null, 2),
-        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot. La Perle. ((How to unlock|#u-fence-tyrone))', 'r', null, null, 3),
+        R('#Dunk\'s Trailer', 'Narcotics and jewelry Low; bills Very Low. South Port Gellhorn. ((How to unlock|#u-fence-dunk))', 'v', null, null, 2),
+        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot. La Perle. ((How to unlock|#u-fence-tyrone))', 'v', null, null, 3),
         R('#Yasmani', 'Jewelry and bills **High**; narcotics Medium. Pays cash on the spot, and more jobs for him raise his rates. Little Cuba. ((How to unlock|#u-fence-yasmani))', 'v', null, null, 3)
       ], notes: [
         ['The early fences take goods through a drop box and pay after.'],
@@ -1614,80 +1619,84 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   }
 
 
-  // ═══════ UNLOCKS ═══════
-  // Gameplay unlocks only: tools, features, activities, weather, fences, weapons with a use. No walkthroughs.
-  // One home per unlock: other sections point here with ((label|#u-id)) links.
-  // { id, name, kind, ch (see chOk), conf, gets, where, when, how (trigger), src: [[label, https url or '']], see: [[label, #anchor]], notes }
-  var BEFORE_V3 = ['Guide research before v3 (not recorded per item)', ''];
+  // ═══════ UNLOCKS + FUN STUFF ═══════
+  // Unlocks: things that change how you play (tools, features, activities, weather, fences, useful weapons).
+  // Fun Stuff: things just for style or laughs (rare clothes, tattoos, cosmetic weapons, easter eggs).
+  // No walkthroughs: what you get, where, when, what triggers it. One home per item; other sections link here
+  // with ((label|#u-id)) or ((label|#f-id)).
+  // { id, name, kind, ch (see chOk), conf, gets, where, when, how, src: [[label, https url]] (only sources we're
+  //   95% sure carry the info; none = no Source line), see: [[label, #anchor]], needs, notes }
   var UNLOCKS = [
     { id: 'ue-activities', name: 'Ultimate Edition activities', kind: 'Activity', ch: 0, conf: 'r',
       gets: 'The **PTT Youngin$ Compound** (raid it for items and contraband) and the **Classic Car Collection** (find and restore cars).',
       where: 'Through the story', when: 'Story progress; chapter not listed', how: 'Owning the Ultimate Edition.',
       src: [['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Body › Side activities', '#body']] },
-    { id: 'scuba', name: 'Scuba diving', kind: 'Activity', ch: 1, conf: 'r',
-      gets: 'Kenton\'s boat and dive gear, free, for wreck dives and sunken treasure.',
-      where: 'Kenton, Key Lento', when: 'Chapter 1', how: 'Kenton\'s mission *Island Dreams*, then his follow-up call.',
-      src: [BEFORE_V3], see: [['Body › Side activities', '#body']] },
+    { id: 'scuba', name: 'Scuba diving', kind: 'Activity', ch: 1,
+      gets: 'Kenton\'s boat and scuba gear for wreck dives and sunken treasure.',
+      where: 'Kenton\'s shop, Key Lento', when: 'Chapter 1', how: 'Story mission *Island Dreams*.',
+      src: [['VGC', 'https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/'], ['PowerPyx', 'https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/']],
+      see: [['Body › Side activities', '#body']],
+      notes: [['Borrowing the boat and gear free afterwards may need Kenton\'s follow-up call first.', 'r']] },
     { id: 'switching', name: 'Free character switching', kind: 'Feature', ch: 2,
-      gets: 'Switch between Jason and Lucia freely.',
-      where: 'Story', when: 'Chapter 2', how: 'Story mission *Breakfast Run*.',
-      src: [BEFORE_V3], see: [['People › Jason & Lucia', '#people']],
-      notes: [['gta6.laftel.io puts it at the Partner Menu tutorial in *Coffee Break* instead.', 'r']] },
+      gets: 'Switch between Jason and Lucia freely: hold {right} for the partner menu, then {r1}.',
+      where: 'Starlet Motel', when: 'Chapter 2', how: 'Story mission *Coffee Break*, which starts straight after *Breakfast Run*.',
+      src: [['The Click', 'https://www.theclick.gg/switch-characters-in-gta-6/'], ['gta6.laftel.io', 'https://gta6.laftel.io/']],
+      see: [['People › Jason & Lucia', '#people']] },
     { id: 'slim-jim', name: 'Slim Jim', kind: 'Tool', ch: 2,
-      gets: 'Break into locked cars.',
+      gets: 'Break into locked cars quietly (not keyless ones).',
       where: 'Moses', when: 'Chapter 2', how: 'Story mission *Moses*.',
-      src: [BEFORE_V3], see: [['Garage › Owning cars', '#g-rules'], ['Wanted › Losing them', '#heat']] },
+      src: [['VGC', 'https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/'], ['PC Gamer', 'https://www.pcgamer.com/games/grand-theft-auto/gta-6-slim-jim/']],
+      see: [['Garage › Owning cars', '#g-rules'], ['Wanted › Losing them', '#heat']] },
     { id: 'registration', name: 'Car registration', kind: 'Feature', ch: 2,
       gets: 'Keep cars: a registered car is yours and needs a garage spot. Your first registration is free.',
       where: 'Moses\'s garage, Port Gellhorn (cars with no tracker). From Chapter 3, any Pay \'n\' Spray also takes cars with a **standard tracker**.',
-      when: 'Chapter 2; Pay \'n\' Spray from Chapter 3', how: 'Chapter 2 story progress.',
-      src: [BEFORE_V3], see: [['Garage › Owning cars', '#g-rules']] },
+      when: 'Chapter 2; Pay \'n\' Spray from Chapter 3', how: 'Story mission *Moses*.',
+      src: [['VGC', 'https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/']], see: [['Garage › Owning cars', '#g-rules']] },
     { id: 'hurricanes', name: 'Hurricanes', kind: 'Weather', ch: 2,
       gets: 'Hurricanes join the random weather: heavy rain, wind, fog and debris, with slippery roads and poor visibility. They\'re rare.',
       where: 'Freddie\'s fenced compound on the north-west shore of Lake Leonida, North Leonard County. No map marker.',
       when: 'From Chapter 2',
       how: 'Finish Freddie\'s hidden Strangers & Freaks mission *Retest Freddie\'s Defenses*. Break in once (climb the water-tower ladder and drop inside) and talk to him on the bunker intercom, wait a few in-game days for his text, then break in again. The ladder is blocked the second time, so use whatever tall vehicle is parked nearby to get past the fence.',
       src: [['Your video summary', ''], ['PowerPyx', 'https://www.powerpyx.com/gta-6-retest-freddies-defenses/'], ['AlcastHQ', 'https://alcasthq.com/gta-6-hurricane/']],
-      see: [['Body › Side activities', '#body'], ['Garage › Standouts (Freddie\'s Dubsta)', '#g-standouts']],
+      see: [['Body › Side activities', '#body'], ['Garage › Standouts (Freddie\'s Dubsta)', '#g-standouts'], ['Fun Stuff › Lucia\'s bunny pajamas', '#f-bunny-pajamas']],
       notes: [['Manual-save first; the mission doesn\'t replay.'],
-        ['At the end you choose to stay or leave: hurricanes unlock either way. Staying pays $10,000 but skips a week (call your partner first or the relationship can drop). Both give you Freddie\'s Dubsta.']] },
-    { id: 'fence-dunk', name: 'Dunk\'s Trailer (fence)', kind: 'Fence', ch: 2, conf: 'r',
+        ['At the end you choose to stay or leave: hurricanes unlock either way. Staying pays $10,000 but skips a week (call your partner first or the relationship can drop). Both give you Freddie\'s Dubsta.'],
+        ['Sources disagree on which way in comes first; some use the tunnel under the shipping container first and the water tower second.', 'r']] },
+    { id: 'fence-dunk', name: 'Dunk\'s Trailer (fence)', kind: 'Fence', ch: 2,
       gets: 'A fence for narcotics, jewelry and marked bills. Rates are under Money › Fences.',
       where: 'South Port Gellhorn', when: 'Chapter 2', how: 'Story mission *Slam Dunk*.',
-      src: [['gta6.laftel.io', 'https://gta6.laftel.io/'], ['GTABoss money guide', '']], see: [['Money › Fences', '#money']] },
+      src: [['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/'], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
     { id: 'snap-gun', name: 'Snap Gun', kind: 'Tool', ch: 3,
       gets: 'Pick locked doors without tripping their alarm.',
-      where: 'Yasmani, Little Cuba', when: 'Chapter 3', how: 'Finish one of Yasmani\'s jewelry jobs and bring him the piece.',
-      src: [BEFORE_V3], see: [['Robberies › Tools you need', '#robbery']] },
+      where: 'Yasmani, Little Cuba', when: 'Chapter 3', how: 'After *Boobie Time*, finish one of Yasmani\'s three jewelry jobs and bring him the piece.',
+      src: [['Beebom', 'https://beebom.com/how-to-get-snap-gun-gta-6/']], see: [['Robberies › Tools you need', '#robbery']] },
     { id: 'dye-jammer', name: 'Dye Pack Jammer', kind: 'Tool', ch: 3,
-      gets: 'Fences buy marked bills. The same mission also opens **payday loans and small banks** as targets.',
-      where: 'Raul\'s crew', when: 'Chapter 3', how: 'Story mission *Credit Check*.',
-      src: [BEFORE_V3], see: [['Robberies › Tools you need', '#robbery'], ['Robberies › ATMs', '#robbery']] },
+      gets: 'Marked bills from banks and payday loan stores survive the dye packs, so fences buy them. The same mission opens **banks and payday loan stores** as targets.',
+      where: 'Karim, at Raul\'s crew hideout', when: 'Chapter 3', how: 'Story mission *Credit Check* (after *Crosstown Traffic*).',
+      src: [['VGC', 'https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough/'], ['Insider Gaming', 'https://insider-gaming.com/dye-pack-jammer-gta-6/']],
+      see: [['Robberies › Tools you need', '#robbery'], ['Robberies › ATMs', '#robbery']] },
     { id: 'key-cloner', name: 'Key Cloner', kind: 'Tool', ch: 3,
-      gets: 'Steal cars that need a key clone.',
-      where: 'Randy', when: 'Chapter 3', how: 'Randy, in Chapter 3 (mission not named yet).',
-      src: [BEFORE_V3], see: [['Garage › Owning cars', '#g-rules']] },
-    { id: 'fence-tyrone', name: 'Tyrone (fence)', kind: 'Fence', ch: 3, conf: 'r',
+      gets: 'A phone app that clones keys, so you can steal keyless cars. Both characters keep it.',
+      where: 'Randy', when: 'Chapter 3', how: 'Randy\'s mission *Clonin\' Keys, Makin\' Gs* (after *Crosstown Traffic*).',
+      src: [['AllThingsHow', 'https://allthings.how/gta-6-key-cloner-how-to-get/'], ['games.gg', 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-the-key-cloner/']],
+      see: [['Garage › Owning cars', '#g-rules']] },
+    { id: 'fence-tyrone', name: 'Tyrone (fence)', kind: 'Fence', ch: 3,
       gets: 'The best narcotics fence. Pays cash on the spot. Rates are under Money › Fences.',
       where: 'La Perle', when: 'Chapter 3', how: 'Chapter 3 story progress (mission not listed).',
-      src: [['gta6.laftel.io', 'https://gta6.laftel.io/'], ['GTABoss money guide', '']], see: [['Money › Fences', '#money']] },
+      src: [['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/'], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
     { id: 'fence-yasmani', name: 'Yasmani (fence)', kind: 'Fence', ch: 3,
       gets: 'The best jewelry and marked-bill fence. Pays cash on the spot; more jobs for him raise his rates.',
       where: 'Little Cuba', when: 'Chapter 3', how: 'Story mission *Boobie Time*.',
-      src: [['GTABoss money guide', ''], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
-    { id: 'evergreen-cabin', name: 'Evergreen Cabin secret room', kind: 'Weapon', ch: 3,
-      gets: 'The **Tallaloko Knife**, a unique melee weapon (no source lists different stats from a normal knife), plus jewelry worth about $67,200 to fence.',
-      where: 'Evergreen Cabin, west shore of Lake Tallaloko (East Lummox County), inside a guarded gated resort. The keypad is on the upstairs door.',
-      when: 'After Chapter 2',
-      how: 'Photograph (not just read) the Zanda Burg email on the computer in the underwater BURG facility, under the yellow buoy west of Mile Zero Air Station; scuba needed. Then enter **7304** on the keypad.',
-      src: [['rockit14tv reel', 'https://www.instagram.com/reel/DgxXBmeMH04/'], ['VGC', 'https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/'], ['Gfinity', 'https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife']],
-      needs: [['Scuba diving', '#u-scuba']],
-      notes: [['Sources disagree on what the keypad needs. VGC says you also have to photograph Marcus Fielding\'s email at Poppers Convenience in Watson Bay; Gfinity says the BURG email is enough; commenters on the reel say they skipped both.', 'r'],
-        ['Go at night: fewer guards, and being seen brings the police. One guide swims around the end of the brick wall from the lake to skip the front gate.', 'r']] },
+      src: [['Beebom', 'https://beebom.com/how-to-get-snap-gun-gta-6/'], ['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/']], see: [['Money › Fences', '#money']] },
+    { id: 'garage-fence', name: 'Fencing from your garage', kind: 'Feature', ch: 3,
+      gets: 'Drop stolen goods at any garage you own and pick which fence buys them, instead of driving to the fence.',
+      where: 'Your garages', when: 'Chapter 3', how: 'Unlocking Yasmani as a fence.',
+      src: [['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/'], ['IceManIsaac (YouTube)', 'https://youtu.be/4WutklK2SS4'], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
     { id: 'vaults', name: 'Bank vaults', kind: 'Feature', ch: 4,
       gets: 'Vault runs at the big banks.',
-      where: 'Yasmani', when: 'End of Chapter 4', how: 'Yasmani\'s optional mission *That\'s Where the Money Is...*, available once *VCIA Takedown* is done.',
-      src: [BEFORE_V3], see: [['Robberies › Vault run', '#robbery']] },
+      where: 'Yasmani; the mission starts at Cafe Orquidea, Ocean Beach', when: 'Chapter 4', how: 'Yasmani\'s optional mission *That\'s Where the Money Is...*, once *VCIA Takedown* is done.',
+      src: [['games.gg', 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thats-where-the-money-is-mission-bank-vault-guide/']],
+      see: [['Robberies › Vault run', '#robbery']] },
     { id: 'brass-knuckles', name: 'Permanent brass knuckles', kind: 'Weapon', ch: 4, conf: 'r',
       gets: 'Brass knuckles you keep ($85) and a baton. Knuckle takedowns are one hit and don\'t count as lethal.',
       where: 'Big Shots, Hamlet', when: 'Chapter 4', how: 'A Chapter 4 mission (not named).',
@@ -1701,7 +1710,40 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       where: 'Blue warehouse door north of Hamlet', when: 'Chapter not confirmed', how: 'Switch characters several times beside the door.',
       src: [['Caspahz (YouTube)', 'https://youtu.be/WhNZBLk2bvQ?t=233']], see: [['Gear › What you carry', '#gear']] }
   ];
+  var FUN = [
+    { id: 'zombie-deer', name: 'Zombie Deer tattoo (Pet Cemetery)', kind: 'Tattoo', ch: 0,
+      gets: 'The Zombie Deer tattoo design, and a black cat named Gomez you can pet and feed treats.',
+      where: 'Grayson, south-west Lummox County', when: 'No chapter listed',
+      how: 'Spot the black cat around Grayson twice, then go to Benson Real Estate at night and scan the item under the desk with WAiNK. The cat then leads you to the Pet Cemetery.',
+      src: [['Gfinity', 'https://www.gfinityesports.com/article/gta-6-pet-cemetery-easter-egg-unlock-zombie-deer-tattoo'], ['NoobFeed', 'https://www.noobfeed.com/articles/gta-6-pet-cemetery-easter-egg']] },
+    { id: 'tommy-shirt', name: 'Tommy Vercetti\'s shirt and bike', kind: 'Clothes', ch: 0, conf: 'r',
+      gets: 'Tommy Vercetti\'s blue Hawaiian shirt and a Malibu Zombie Bobber motorcycle. Have a free garage spot or you lose the bike.',
+      where: 'Starts at the Badger R&D Tower in Key Lento; ends at the T.H. Power Station', when: 'No chapter listed',
+      how: 'The Reactor 2 easter egg: flip the right switch at 13 LPL substations in order, without dying or fast-travelling, then go through the portal at the power station.',
+      src: [['Shacknews', 'https://www.shacknews.com/article/151526/tommy-vercetti-shirt-bike-reactor-2-easter-egg-gta6']] },
+    { id: 'bunny-pajamas', name: 'Lucia\'s bunny pajamas', kind: 'Clothes', ch: 2,
+      gets: 'An outfit for Lucia you can\'t buy in stores.',
+      where: 'Freddie\'s bunker, Lake Leonida', when: 'From Chapter 2', how: 'At the end of *Retest Freddie\'s Defenses*, choose to stay in the bunker.',
+      src: [['GameRiv', 'https://gameriv.com/gta-6-how-to-get-lucia-bunny-pajamas/'], ['AlcastHQ', 'https://alcasthq.com/gta-6-hurricane/']],
+      needs: [['Hurricanes (same mission)', '#u-hurricanes']],
+      notes: [['Missable: do the mission **as Lucia**. Playing it as Jason, or leaving, gives no pajamas.', 'r']] },
+    { id: 'tallaloko-knife', name: 'Tallaloko Knife (Evergreen Cabin)', kind: 'Weapon', ch: 3,
+      gets: 'The **Tallaloko Knife**, a one-off dagger (no source lists different stats from a normal knife), plus jewelry worth about $67,200 to fence.',
+      where: 'Evergreen Cabin, west shore of Lake Tallaloko (East Lummox County), inside a guarded gated resort. The keypad is on the upstairs door.',
+      when: 'After Chapter 2',
+      how: 'Photograph (not just read) the Zanda Burg email on the computer in the underwater BURG facility, under the yellow buoy west of Mile Zero Air Station. Then enter **7304** on the keypad.',
+      src: [['rockit14tv reel', 'https://www.instagram.com/reel/DgxXBmeMH04/'], ['VGC', 'https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/'], ['Gfinity', 'https://www.gfinityesports.com/article/gta-6-how-to-open-the-evergreen-cabin-get-the-tallaloko-knife']],
+      needs: [['Scuba diving', '#u-scuba']],
+      notes: [['Sources disagree on what the keypad needs. VGC says you also have to photograph Marcus Fielding\'s email at Poppers Convenience in Watson Bay; Gfinity says the BURG email is enough; commenters on the reel say they skipped both.', 'r'],
+        ['Go at night: fewer guards, and being seen brings the police.']] }
+  ];
   var U_GROUPS = [[0, 'Any chapter'], [1, 'Chapter 1'], [2, 'Chapter 2'], [3, 'Chapter 3'], [4, 'Chapter 4'], [5, 'Chapter 5'], [6, 'After the story'], ['x', 'Chapter not confirmed']];
+  var TABS = {
+    unlocks: { list: UNLOCKS, pre: 'u', num: 'U', title: 'Unlocks',
+      intro: 'Things the game keeps locked until you do something: tools, features, activities, weather and fences. What you get, where, when and what triggers it, with no walkthroughs. Other sections link here. Tick <b>Got it</b> as you go.' },
+    fun: { list: FUN, pre: 'f', num: 'F', title: 'Fun Stuff',
+      intro: 'Rare clothes, tattoos, one-off weapons and easter eggs: just for style or a laugh, with nothing that changes how you play (that goes in Unlocks). Tick <b>Got it</b> as you go.' }
+  };
 
   // ═══════ GARAGE ═══════
   var STANDOUT_SETS=["Ultra-Luxe", "Street Racer", "Stock Car", "Race Bikes", "Demolition Derby", "Mudder", "Donks", "Lowriders", "Hot Rods", "Ripped & Shredded", "Retro", "All-Terrain", "DriveShaft Famous", "Chopper", "Topper", "Blinged Up", "Girlypop", "Patriot", "Swamp Style", "Leonida Man", "Fine Art", "Law & Order", "Clout Chaser", "Pedal Power", "Throwback"];
@@ -2227,8 +2269,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     renderSoList(); renderGarList();
   }
 
-  // ═══════ UNLOCKS VIEW ═══════
-  function uGroupId(g) { return 'u-ch' + g; }
+  // ═══════ UNLOCKS + FUN STUFF VIEWS ═══════
   function uLinks(list) {
     return list.map(function (s) {
       if (/^#[a-z0-9-]+$/.test(s[1])) return '<a class="jump" href="' + s[1] + '">' + esc(s[0]) + '</a>';
@@ -2236,15 +2277,15 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       return esc(s[0]);
     }).join(' · ');
   }
-  function renderUnlock(u) {
+  function renderUnlock(u, pre) {
     if (!chOk(u.ch)) return stubCard(u.name, u.ch);
     var got = !!state.got[u.id];
     CC = isUnv(u.conf) ? 'r' : 'v';
     var f = [['You get', rich(u.gets)], ['Where', rich(u.where)], ['When', esc(u.when)], ['How', rich(u.how)]];
     if (u.needs) f.push(['Needs', uLinks(u.needs)]);
-    f.push(['Source', uLinks(u.src)]);
+    if (u.src && u.src.length) f.push(['Source', uLinks(u.src)]);
     if (u.see) f.push(['Used in', uLinks(u.see)]);
-    var h = '<article class="card unl' + (got ? ' got' : '') + '" id="u-' + u.id + '"><h3><span>' + esc(u.name) + '</span>' + badge(CC) + '</h3>' +
+    var h = '<article class="card unl' + (got ? ' got' : '') + '" id="' + pre + '-' + u.id + '"><h3><span>' + esc(u.name) + '</span>' + badge(CC) + '</h3>' +
       '<div class="u-meta"><span class="tag">' + esc(u.kind) + '</span><label class="ck"><input type="checkbox" data-got="' + u.id + '"' + (got ? ' checked' : '') + '> Got it</label></div>' +
       '<dl class="u-f">' + f.map(function (x) { return '<dt>' + x[0] + '</dt><dd>' + x[1] + '</dd>'; }).join('') + '</dl>' +
       renderNotes((u.notes || []).filter(function (n) { return vis(n[1] || u.conf); })) + '</article>';
@@ -2256,24 +2297,26 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     if (state.hideGot && state.got[u.id]) return false;
     return true;
   }
-  function renderUnlocks() {
-    curSec = 'u';
-    var total = UNLOCKS.filter(function (u) { return chOk(u.ch); }), got = total.filter(function (u) { return state.got[u.id]; }).length;
-    var h = '<section class="section" id="unlocks-top"><div class="sec-head"><h2><span class="num">U</span>Unlocks</h2></div>' +
-      '<p class="intro">Things the game keeps locked until you do something: tools, features, activities, weather and fences. What you get, where, when and what triggers it, with no walkthroughs. Other sections link here. Tick <b>Got it</b> as you go.</p>' +
-      '<div class="filters"><label><input type="checkbox" id="uHideGot"' + (state.hideGot ? ' checked' : '') + '> Hide ones I\'ve got</label></div>' +
-      '<p class="tally" aria-live="polite">' + got + ' of ' + total.length + ' unlocked so far</p></section>';
+  function renderTab(key) {
+    var T = TABS[key];
+    curSec = T.pre;
+    var total = T.list.filter(function (u) { return chOk(u.ch); }), got = total.filter(function (u) { return state.got[u.id]; }).length;
+    var h = '<section class="section" id="' + key + '-top"><div class="sec-head"><h2><span class="num">' + T.num + '</span>' + T.title + '</h2></div>' +
+      '<p class="intro">' + T.intro + '</p>' +
+      '<div class="filters"><label><input type="checkbox" data-hidegot' + (state.hideGot ? ' checked' : '') + '> Hide ones I\'ve got</label></div>' +
+      '<p class="tally" aria-live="polite">' + got + ' of ' + total.length + ' got so far</p></section>';
     U_GROUPS.forEach(function (g) {
-      var items = UNLOCKS.filter(function (u) { return u.ch === g[0] && uShown(u); });
+      var items = T.list.filter(function (u) { return u.ch === g[0] && uShown(u); });
       if (!items.length) return;
-      h += '<section class="section u-group" id="' + uGroupId(g[0]) + '"><h3 class="u-ch">' + esc(g[1]) + '</h3><div class="grid">' + items.map(renderUnlock).join('') + '</div></section>';
+      h += '<section class="section u-group" id="' + T.pre + '-ch' + g[0] + '"><h3 class="u-ch">' + esc(g[1]) + '</h3><div class="grid">' + items.map(function (u) { return renderUnlock(u, T.pre); }).join('') + '</div></section>';
     });
-    document.getElementById('unlocks').innerHTML = h;
-    if (view === 'unlocks') setToc();
+    document.getElementById(key).innerHTML = h;
   }
-  function unlockToc() {
-    return U_GROUPS.filter(function (g) { return UNLOCKS.some(function (u) { return u.ch === g[0] && uShown(u); }); })
-      .map(function (g) { return [uGroupId(g[0]), g[0] === 0 ? 'Any' : g[0] === 6 ? 'Post-story' : g[0] === 'x' ? 'Unconfirmed' : 'Ch ' + g[0]]; });
+  function renderUnlocks() { renderTab('unlocks'); renderTab('fun'); if (view === 'unlocks' || view === 'fun') setToc(); }
+  function tabToc(key) {
+    var T = TABS[key];
+    return U_GROUPS.filter(function (g) { return T.list.some(function (u) { return u.ch === g[0] && uShown(u); }); })
+      .map(function (g) { return [T.pre + '-ch' + g[0], g[0] === 0 ? 'Any' : g[0] === 6 ? 'Post-story' : g[0] === 'x' ? 'Unconfirmed' : 'Ch ' + g[0]]; });
   }
   // Internal links: jump to the right view, then to the element.
   function jumpTo(hash, push) {
@@ -2291,22 +2334,23 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   var GUIDE_TOC = SECTIONS.map(function (s) { return [s.id, s.nav]; });
   var GARAGE_TOC = [['g-picks', 'Picks'], ['g-standouts', 'Standouts'], ['g-garages', 'Garages'], ['g-selling', 'Selling cars'], ['g-rules', 'Owning cars']];
   var view = '';
-  function viewFromHash(h) { if (h == null) h = location.hash.slice(1); return h === 'garage' || h.indexOf('g-') === 0 ? 'garage' : h === 'unlocks' || h.indexOf('u-') === 0 ? 'unlocks' : 'guide'; }
+  function viewFromHash(h) { if (h == null) h = location.hash.slice(1); return h === 'garage' || h.indexOf('g-') === 0 ? 'garage' : h === 'unlocks' || h.indexOf('u-') === 0 ? 'unlocks' : h === 'fun' || h.indexOf('f-') === 0 ? 'fun' : 'guide'; }
   function setToc() {
-    var list = view === 'garage' ? GARAGE_TOC : view === 'unlocks' ? unlockToc() : [['gsearch', '🔍 Search']].concat(GUIDE_TOC);
+    var list = view === 'garage' ? GARAGE_TOC : view === 'unlocks' || view === 'fun' ? tabToc(view) : [['gsearch', '🔍 Search']].concat(GUIDE_TOC);
     document.getElementById('toc').innerHTML = list.map(function (t) { return '<a href="#' + t[0] + '" data-toc="' + t[0] + '">' + esc(t[1]) + '</a>'; }).join('');
   }
   function setView(v) {
     if (v === view) return;
     view = v;
     document.body.classList.toggle('v-garage', v === 'garage');
-    document.body.classList.toggle('v-unlocks', v === 'unlocks');
+    document.body.classList.toggle('v-unlocks', v === 'unlocks' || v === 'fun');
     document.getElementById('unlocks').hidden = v !== 'unlocks';
+    document.getElementById('fun').hidden = v !== 'fun';
     document.getElementById('guide').hidden = v !== 'guide';
     document.getElementById('garage').hidden = v !== 'garage';
     document.querySelectorAll('[data-view]').forEach(function (a) { if (a.getAttribute('data-view') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     setToc();
-    document.title = (v === 'garage' ? 'Garage · ' : v === 'unlocks' ? 'Unlocks · ' : '') + 'GTA 6 Field Guide · gorgon.live';
+    document.title = (v === 'garage' ? 'Garage · ' : v === 'unlocks' ? 'Unlocks · ' : v === 'fun' ? 'Fun Stuff · ' : '') + 'GTA 6 Field Guide · gorgon.live';
     if (typeof tbSummary === 'function' && tbMore) tbSummary();
     observe();
   }
@@ -2493,11 +2537,13 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     if (p) { var k = p.getAttribute('data-own'); state.own[k] = !state.own[k]; save(); p.setAttribute('aria-pressed', String(state.own[k])); renderSoList(); renderGarList(); }
   });
   window.addEventListener('hashchange', function () { setView(viewFromHash()); });
-  var uEl = document.getElementById('unlocks');
-  uEl.addEventListener('change', function (e) {
-    var t = e.target, id = t.getAttribute('data-got');
-    if (id) { if (t.checked) state.got[id] = 1; else delete state.got[id]; save(); renderUnlocks(); var back = uEl.querySelector('[data-got="' + id + '"]'); if (back) back.focus(); }
-    else if (t.id === 'uHideGot') { state.hideGot = t.checked; save(); renderUnlocks(); var b2 = document.getElementById('uHideGot'); if (b2) b2.focus(); }
+  ['unlocks', 'fun'].forEach(function (key) {
+    var uEl = document.getElementById(key);
+    uEl.addEventListener('change', function (e) {
+      var t = e.target, id = t.getAttribute('data-got');
+      if (id) { if (t.checked) state.got[id] = 1; else delete state.got[id]; save(); renderUnlocks(); var back = uEl.querySelector('[data-got="' + id + '"]'); if (back) back.focus(); }
+      else if (t.hasAttribute('data-hidegot')) { state.hideGot = t.checked; save(); renderUnlocks(); var b2 = uEl.querySelector('[data-hidegot]'); if (b2) b2.focus(); }
+    });
   });
   // In-page links between views (pointer lines, Used in, Needs).
   document.addEventListener('click', function (e) {
@@ -2510,7 +2556,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     a.addEventListener('click', function (e) {
       e.preventDefault();
       var v = a.getAttribute('data-view');
-      history.pushState(null, '', v === 'garage' ? '#garage' : v === 'unlocks' ? '#unlocks' : location.pathname + location.search);
+      history.pushState(null, '', v === 'garage' ? '#garage' : v === 'unlocks' ? '#unlocks' : v === 'fun' ? '#fun' : location.pathname + location.search);
       setView(v);
       window.scrollTo(0, 0);
     });

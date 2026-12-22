@@ -2,7 +2,7 @@
   "id": "./",
   "name": "GTA 6 Field Guide",
   "short_name": "GTA 6 Guide",
-  "description": "Fan field guide for GTA 6: controls, Focus, stealth, wanted heat, robberies, and a Garage tracker for standout vehicles and garages.",
+  "description": "Fan field guide for GTA 6: controls, Focus, stealth, wanted heat, robberies, an Unlocks tracker, Fun Stuff, and a Garage tracker for standout vehicles and garages.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

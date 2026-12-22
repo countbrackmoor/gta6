@@ -3,6 +3,23 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.0.0] — 2026-12-22
+
+### Added
+- **Unlocks tab (`#unlocks`):** every gameplay unlock in one place, grouped by chapter: what you get, where, when, what triggers it, sources and where it's used. No walkthroughs. Got-it ticks with a tally and a Hide-ones-I've-got filter; chapter locks as elsewhere. 17 entries: Ultimate Edition activities, scuba, free character switching, Slim Jim, car registration, hurricanes, Dunk's Trailer, Snap Gun, Dye Pack Jammer, Key Cloner, Tyrone, Yasmani, fencing from your garage (new), bank vaults, permanent brass knuckles, cheats, the hidden armory.
+- **Fun Stuff tab (`#fun`):** rare clothes, tattoos, one-off weapons and easter eggs that don't change how you play, in the same format: the Tallaloko Knife (Evergreen Cabin), Lucia's bunny pajamas (missable), the Zombie Deer tattoo (Pet Cemetery) and Tommy Vercetti's shirt and bike.
+- In-page links: `((label|#u-id))` / `((label|#f-id))` jump between tabs and flash the target card.
+
+### Changed
+- **One home per unlock:** where and how to get each unlock moved out of Robberies, Body, Gear, People, Settings, Money › Fences and Garage › Owning cars; those lines keep their usage and end in a "How to unlock ›" link. "Unlock these first" is now "Tools you need".
+- **Sources:** each unlock lists only sources confirmed to carry that information (owner's 95% rule). Two or more now back scuba, Dunk's Trailer, Tyrone and garage fencing, so they're no longer tagged Unverified (also the Dunk and Tyrone rows in Money › Fences).
+- **Free switching** now names *Coffee Break*, which starts straight after *Breakfast Run* (The Click, gta6.laftel.io), with the partner-menu controls. Key Cloner names Randy's *Clonin' Keys, Makin' Gs*; the Dye Pack Jammer comes from Karim in *Credit Check*; vaults start at Cafe Orquidea.
+- **Hurricanes:** a note on the sources' disagreement about which way in comes first, and a link to the bunny pajamas.
+- **Moved to gorgon.live/gta6/** (repo renamed `gta6`). The old address forwards and retires the old app's service worker; ticks and settings carry over (same `localStorage` key). An installed app needs reinstalling from the new address.
+- Storage schema 6: adds `got` and `hideGot`; older saves start them empty.
+- Phones: the view tabs scroll sideways when they don't fit.
+- Service worker cache `gta6-guide-3.0.0`.
+
 ## [2.6.5] — 2026-12-21
 
 ### Added
