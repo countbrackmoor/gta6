@@ -3,34 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#160a2c">
+<meta name="theme-color" content="#0b6b3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="GTA 6 Guide">
-<title>GTA 6 Field Guide · gorgon.live</title>
-<meta name="description" content="Fan field guide for GTA 6: controls, Focus, stealth, wanted levels and heat, robberies and money, with PlayStation / Xbox and control-scheme toggles, a story spoiler gate, and a Garage tracker for every standout vehicle and garage.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd36e'/%3E%3Cstop offset='1' stop-color='%23ff4fa3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%23241046'/%3E%3Ccircle cx='16' cy='17' r='9' fill='url(%23g)'/%3E%3Crect x='4' y='19' width='24' height='1.6' fill='%23241046'/%3E%3Crect x='4' y='22.4' width='24' height='2' fill='%23241046'/%3E%3C/svg%3E">
+<meta name="apple-mobile-web-app-title" content="Mile Zero">
+<title>Mile Zero · GTA 6 · gorgon.live</title>
+<meta name="description" content="Mile Zero, a fan guide to GTA 6 mechanics and unlocks: controls, Focus, stealth, wanted levels and heat, robberies and money, with PlayStation / Xbox and control-scheme toggles, a story spoiler gate, and a Garage tracker for every standout vehicle and garage.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230b6b3a'/%3E%3Cpath d='M7 6h18v12.5L16 27l-9-8.5Z' fill='%23fff'/%3E%3Ctext x='16' y='19' font-family='Arial,sans-serif' font-weight='700' font-size='12' text-anchor='middle' fill='%230b6b3a'%3E0%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Overpass+Mono:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* GTA 6 Field Guide — synthwave beach.
-   Sunset sky, striped sun, palm silhouettes; everything breathes slowly. */
+/* Mile Zero — road signs. Highway green and white, warning-sign yellow for anything unconfirmed,
+   mile markers for sections and exits for chapters. Flat colors, no glow. */
 :root {
-  --bg: #160a2c; --bg2: #0d0619;
-  --panel: rgba(40,17,70,0.82); --panel2: rgba(56,24,96,0.78);
-  --line: #4d2a7e; --line2: #3a2066;
-  --text: #FBF2FF; --muted: #D3BFEC; --dim: #B9A1DC;
-  --pink: #FF4FA3; --cyan: #3FE3FF; --sun: #FFA05C; --gold: #FFD36E;
-  --pinkrgb: 255,79,163; --cyanrgb: 63,227,255; --sunrgb: 255,160,92;
-  --v: #3FE3FF; --r: #FFC15C; --u: #FF8AC9;
-  --chip-bg: #2b1452; --chip-line: #7046b8;
-  --f-head: 'Orbitron', 'Space Grotesk', sans-serif;
-  --f-ui: 'Space Grotesk', system-ui, sans-serif;
-  --f-body: 'Inter', system-ui, sans-serif;
+  --bg: #1b1d1c; --bg2: #151716;
+  --panel: #232725; --panel2: #262b28;
+  --line: #39403b; --line2: #2f3531;
+  --text: #eef1ec; --muted: #c5cdc7; --dim: #97a69d;
+  --pink: #2fae6b; --cyan: #8fdcb0; --sun: #ffcc00; --gold: #ffffff;
+  --pinkrgb: 47,174,107; --cyanrgb: 143,220,176; --sunrgb: 255,204,0;
+  --v: #8fdcb0; --r: #ffcc00; --u: #ffcc00;
+  --chip-bg: #2c312e; --chip-line: #4d5650;
+  --sign: #0b6b3a;
+  --f-head: 'Overpass', system-ui, sans-serif;
+  --f-ui: 'Overpass', system-ui, sans-serif;
+  --f-body: 'Overpass', system-ui, sans-serif;
+  --f-mono: 'Overpass Mono', ui-monospace, monospace;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 215px; }
@@ -417,90 +419,77 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   .vmap { padding: 11px 13px; }
   .toc a { padding: 11px 12px; }
 }
+
+/* ══ Mile Zero overrides ══ */
+body { background: var(--bg); }
+::selection { background: rgba(var(--sunrgb), .35); }
+.card, .hero h1, .sec-head h2::after, .topbar::after, .seg button[aria-pressed="true"], .maplink .mi { animation: none !important; }
+.hero.mz { min-height: 0; display: block; background: var(--sign); border-bottom: 6px solid #fff; }
+.hero.mz .hero-copy { padding: 30px max(20px, env(safe-area-inset-right)) 24px max(20px, env(safe-area-inset-left)); align-items: center; }
+.hero.mz h1 { display: flex; align-items: center; gap: .28em; margin: 0 0 8px; font: 800 clamp(40px, 7vw, 68px)/1 var(--f-head); letter-spacing: -.01em; color: #fff; text-shadow: none; }
+.shield { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 1.35em; height: 1.5em; padding: 0 0 .3em; background: #fff; color: var(--sign); font-size: .5em; line-height: 1; -webkit-clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%); clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%); }
+.hero.mz p.sub { color: #e3f2e9; text-shadow: none; font-weight: 600; font-size: 17px; }
+.hero.mz .legend { margin-top: 14px; }
+.hero.mz .legend .lbl { text-transform: none; letter-spacing: 0; font: 600 13.5px/1.3 var(--f-body); color: #e3f2e9; opacity: 1; }
+.hero.mz .legend .badge { background: #141615; padding: 6px 10px 6px 8px; border-radius: 4px; }
+.maplink .mi { background: #fff; color: var(--sign); border: 0; border-radius: 6px; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.maplink .ml { text-shadow: none; color: #fff; }
+.maplink:hover .mi, .maplink:focus-visible .mi { background: #fff; }
+/* Unverified = a yellow warning diamond */
+.badge.u { gap: 6px; border: 0; border-radius: 0; padding: 0; font: 700 10.5px/1 var(--f-mono); letter-spacing: .06em; color: var(--u); }
+.badge.u::before { content: '!'; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 17px; height: 17px; padding-top: 1px; background: var(--u); color: #141615; font: 800 11px/1 var(--f-head); -webkit-clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.legend .badge.u { font-size: 11.5px; }
+/* Top bar */
+.topbar { background: #141615; -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom: 1px solid var(--line); }
+.topbar::after { display: none; }
+.views a { font: 800 13px/1 var(--f-head); letter-spacing: .06em; border: 2px solid var(--line); border-radius: 4px; background: transparent; color: var(--muted); }
+.views a[aria-current="page"] { background: #fff; color: var(--sign); border-color: #fff; }
+.seg { border-radius: 6px; background: var(--panel); }
+.seg button { border-radius: 4px; font-weight: 700; }
+.seg button[aria-pressed="true"], .pill[aria-pressed="true"] { background: #fff; color: var(--sign); }
+.pill, .tb-more, .demo-ctl button, .gate-box button { background: var(--panel); border-radius: 6px; }
+.toc a { border-radius: 4px; }
+.toc a:hover, .toc a.on { background: var(--panel); border-color: var(--line); }
+/* Sections: mile markers */
+.sec-head h2 { font: 800 22px/1.2 var(--f-head); letter-spacing: .02em; }
+.sec-head h2::after { display: none; }
+.sec-head h2 .num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 30px; padding: 2px 6px 0; margin-right: 12px; vertical-align: 2px; background: var(--sign); color: #fff; border: 2px solid #fff; border-radius: 3px; font: 800 13px/1 var(--f-head); }
+.card { border-radius: 6px; box-shadow: none; }
+.card h3 { font-weight: 800; }
+ul.notes li::before { background: var(--pink); box-shadow: none; border-radius: 1px; }
+.chip { border-radius: 5px; }
+.card.stub { background: transparent; border: 2px dashed var(--line); }
+.closed { display: inline-flex; align-items: center; flex: 0 0 auto; padding: 4px 7px 3px; border-radius: 3px; background: #e8771e; color: #141615; font: 800 10px/1 var(--f-head); letter-spacing: .08em; text-transform: uppercase; }
+.lock-note { color: var(--dim); }
+/* Unlocks: chapters are exits */
+.u-ch { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font: 800 13px/1 var(--f-head); letter-spacing: .08em; }
+.u-ch .exit { display: inline-flex; padding: 6px 9px 5px; background: var(--sign); color: #fff; border: 2px solid #fff; border-radius: 4px; font: 800 12px/1 var(--f-head); letter-spacing: .08em; }
+dl.u-f dt { font-family: var(--f-mono); font-weight: 600; letter-spacing: .04em; }
+.tally { color: var(--sun); }
+/* Dialogs, toasts, demos */
+.gate-box, .demo-box { background: #202422; box-shadow: 0 24px 70px rgba(0,0,0,.6); border-radius: 8px; }
+.gate-box .gate-all, .toast button, .demo-ctl button.play { background: #fff; color: var(--sign); }
+.demo-btn { background: transparent; border-color: var(--pink); border-radius: 4px; }
+.demo-pad .body { fill: #222624; stroke: #4d5650; } .demo-pad .k { fill: #2c312e; stroke: #5b655f; } .demo-pad .base { fill: #1b1e1c; stroke: #4d5650; }
+.demo-pad .kt { font-family: var(--f-ui); fill: #c5cdc7; }
+.demo-pad .on { stroke: #fff; filter: none; }
+@keyframes dk-tap { 0% { fill: #fff; } 35% { fill: #2fae6b; } 100% { fill: #1f7d4c; } }
+@keyframes dk-mash { 0%, 100% { fill: #2fae6b; } 50% { fill: #39403b; } }
+.dp { background: #26302b; }
+.dp .dc { background: #fffbe6; color: #141615; } .dp .dc .chip { background: #141615; border-color: #141615; }
+.demo-ov, .gate { background: rgba(10,12,11,.82); }
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#3a1b7c"/>
-        <stop offset=".38" stop-color="#9d3aae"/>
-        <stop offset=".62" stop-color="#e9469d"/>
-        <stop offset=".8" stop-color="#ff6f8e"/>
-        <stop offset="1" stop-color="#ff9e6c"/>
-      </linearGradient>
-      <linearGradient id="sunG" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#ffe58a"/>
-        <stop offset=".55" stop-color="#ffa05c"/>
-        <stop offset="1" stop-color="#ff4fa3"/>
-      </linearGradient>
-      <radialGradient id="haloG" cx=".5" cy=".5" r=".5">
-        <stop offset="0" stop-color="#ffd36e" stop-opacity=".55"/>
-        <stop offset=".55" stop-color="#ff4fa3" stop-opacity=".22"/>
-        <stop offset="1" stop-color="#ff4fa3" stop-opacity="0"/>
-      </radialGradient>
-      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#7a2a8f"/>
-        <stop offset="1" stop-color="#1d0c3a"/>
-      </linearGradient>
-      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-        <stop offset=".55" stop-color="#160a2c" stop-opacity="0"/>
-        <stop offset="1" stop-color="#160a2c" stop-opacity=".92"/>
-      </linearGradient>
-      <mask id="sunCut">
-        <rect x="0" y="0" width="1200" height="440" fill="#fff"/>
-        <rect x="0" y="236" width="1200" height="4" fill="#000"/>
-        <rect x="0" y="250" width="1200" height="6" fill="#000"/>
-        <rect x="0" y="266" width="1200" height="8" fill="#000"/>
-        <rect x="0" y="284" width="1200" height="10" fill="#000"/>
-      </mask>
-      <path id="leaf" d="M0 0 C 26 -24, 74 -30, 118 -8 C 96 -12, 84 -8, 74 -2 C 62 -10, 50 -8, 40 0 C 30 -6, 16 -4, 0 0 Z"/>
-      <g id="palm">
-        <path d="M-7 0 C -4 -60, 2 -126, 16 -196 L 24 -194 C 12 -126, 8 -60, 7 0 Z"/>
-        <g transform="translate(20 -196)">
-          <use href="#leaf" transform="rotate(-24)"/>
-          <use href="#leaf" transform="rotate(8)"/>
-          <use href="#leaf" transform="rotate(38) scale(.9)"/>
-          <use href="#leaf" transform="rotate(-62) scale(.75)"/>
-          <use href="#leaf" transform="scale(-1 1) rotate(-20)"/>
-          <use href="#leaf" transform="scale(-1 1) rotate(12)"/>
-          <use href="#leaf" transform="scale(-1 1) rotate(42) scale(.9)"/>
-          <use href="#leaf" transform="scale(-1 1) rotate(-58) scale(.75)"/>
-        </g>
-      </g>
-    </defs>
-    <rect width="1200" height="440" fill="url(#sky)"/>
-    <circle class="halo" cx="840" cy="262" r="250" fill="url(#haloG)"/>
-    <circle cx="840" cy="262" r="140" fill="url(#sunG)" mask="url(#sunCut)"/>
-    <rect y="300" width="1200" height="140" fill="url(#sea)"/>
-    <g fill="#ffb36e" opacity=".55">
-      <rect x="760" y="310" width="160" height="3" rx="1.5"/>
-      <rect x="785" y="324" width="110" height="3" rx="1.5"/>
-      <rect x="805" y="338" width="70" height="2.5" rx="1.25"/>
-      <rect x="822" y="351" width="36" height="2" rx="1"/>
-    </g>
-    <g class="palms-back" fill="#7a1f78" opacity=".55">
-      <use href="#palm" transform="translate(300 360) scale(1.05)"/>
-      <use href="#palm" transform="translate(640 364) scale(-.9 .9)"/>
-      <use href="#palm" transform="translate(70 380) scale(.8)"/>
-    </g>
-    <g fill="#4a0f5a" opacity=".88">
-      <use href="#palm" transform="translate(110 446) scale(1.45)"/>
-      <use href="#palm" transform="translate(1100 448) scale(-1.5 1.5)"/>
-      <use href="#palm" transform="translate(1010 440) scale(-1.05 1.05)"/>
-    </g>
-    <rect width="1200" height="440" fill="url(#fade)"/>
-  </svg>
+<header class="hero mz">
   <div class="hero-copy">
     <div class="hero-text">
-    <div class="eyebrow">Fan field guide · Leonida</div>
-    <h1>GTA 6 Field Guide</h1>
-    <p class="sub">Everything you need to play GTA 6 the Red Dead way: controls and Focus, staying ahead of the cops, robberies that pay best when nobody sees you, and where the money is. Plus a Garage tracker for every standout vehicle and garage.</p>
+    <h1><span class="shield" aria-hidden="true">0</span>Mile Zero</h1>
+    <p class="sub">GTA 6 mechanics, unlocks and cars, for playing it the Red Dead way.</p>
     <div class="legend">
-      <span class="lbl">Flagged when not confirmed</span>
       <span class="badge u">Unverified</span>
+      <span class="lbl">means one source, or not tested in game yet</span>
     </div>
     </div>
     <a class="maplink" href="https://www.gtaboss.gg/gta-6/map" target="_blank" rel="noopener" aria-label="Go to the GTABoss map (opens in a new tab)">
@@ -508,11 +497,9 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
         <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
           <path d="M3 8.5 11 5l10 3.5L29 5v18.5L21 27l-10-3.5L3 27Z" fill="currentColor" fill-opacity=".12"/>
           <path d="M11 5v18.5M21 8.5V27"/>
-          <path class="mi-pin" d="M16 20.5s-4.6-4.3-4.6-7.6a4.6 4.6 0 0 1 9.2 0c0 3.3-4.6 7.6-4.6 7.6Z" fill="#160a2c" stroke="#FFD36E"/>
-          <circle class="mi-pin" cx="16" cy="12.9" r="1.6" fill="#FFD36E" stroke="none"/>
         </svg>
       </span>
-      <span class="ml">Go to GTABoss Map</span>
+      <span class="ml">GTABoss map</span>
     </a>
   </div>
 </header>
@@ -521,7 +508,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   <div class="tb-inner">
     <div class="tb-head">
       <nav class="views" aria-label="View">
-        <a href="#guide-top" data-view="guide">Field Guide</a>
+        <a href="#guide-top" data-view="guide">Mechanics</a>
         <a href="#unlocks" data-view="unlocks">Unlocks</a>
         <a href="#fun" data-view="fun">Fun Stuff</a>
         <a href="#garage" data-view="garage">Garage</a>
@@ -572,7 +559,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
 
 <div class="wrap">
   <div class="gsearch guide-only" id="gsearch" role="search">
-    <input type="search" id="gq" placeholder="Search the Field Guide  ( / )" aria-label="Search the Field Guide" autocomplete="off">
+    <input type="search" id="gq" placeholder="Search mechanics  ( / )" aria-label="Search mechanics" autocomplete="off">
     <span class="gq-count" id="gqCount" aria-live="polite"></span>
   </div>
   <main id="guide"></main>
@@ -770,11 +757,11 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   }
   function lockNote(chs) {
     if (!chs.length) return '';
-    return '<p class="lock-note">🔒 ' + chs.length + ' story item' + (chs.length > 1 ? 's' : '') + ' hidden · ' + unlockText(chs) + '</p>';
+    return '<p class="lock-note">' + chs.length + ' story item' + (chs.length > 1 ? 's' : '') + ' hidden · ' + unlockText(chs) + '</p>';
   }
   function stubCard(title, ch, wide) {
     var t = unlockText([ch]);
-    return '<article class="card stub' + (wide ? ' wide' : '') + '"><h3><span>🔒 ' + esc(title) + '</span></h3><p class="lock-note">' + t.charAt(0).toUpperCase() + t.slice(1) + '</p></article>';
+    return '<article class="card stub' + (wide ? ' wide' : '') + '"><h3><span>' + esc(title) + '</span><span class="closed">Road closed</span></h3><p class="lock-note">' + t.charAt(0).toUpperCase() + t.slice(1) + '</p></article>';
   }
 
   // ═══════ CONTENT ═══════
@@ -2166,7 +2153,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   function filtering() { return !!(gf.q || gf.type || gf.area); }
   function lockRow(kind, ch, cls) {
     var t = unlockText([ch]);
-    return '<div class="' + cls + ' lock"><div class="cks"></div><div><div class="vname">🔒 Story ' + kind + '</div><div class="vwhere">' + t.charAt(0).toUpperCase() + t.slice(1) + '</div></div><span></span></div>';
+    return '<div class="' + cls + ' lock"><div class="cks"></div><div><div class="vname"><span class="closed">Road closed</span> Story ' + kind + '</div><div class="vwhere">' + t.charAt(0).toUpperCase() + t.slice(1) + '</div></div><span></span></div>';
   }
   function soVisible(v) {
     if (state.conf === 'verified' && v[8] !== 'v' && !state.found[v.id]) return false;
@@ -2229,7 +2216,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
       var locked = 0, sos = b[6].filter(function (x) { if (!chOk(x[1])) { locked++; return false; } return true; }).map(function (x) {
         return '<button type="button" class="so-find" data-find="' + esc(x[0]) + '">' + esc(x[0]) + '</button>' + (x[2] ? ' <span class="so-why">' + esc(x[2]) + '</span>' : '');
       });
-      if (locked) sos.push('<span class="so-why">🔒 ' + locked + ' story Standout' + (locked > 1 ? 's' : '') + '</span>');
+      if (locked) sos.push('<span class="so-why">' + locked + ' story Standout' + (locked > 1 ? 's' : '') + '</span>');
       var self = STANDOUTS.some(function (v) { return v[1] === b[0]; });
       return '<tr><td class="n">' + (BEST.indexOf(b) + 1) + '</td><td class="car"><b>' + (self ? '<button type="button" class="so-find" data-find="' + esc(b[0]) + '">' + esc(b[0]) + '</button>' : esc(b[0])) + '</b><span class="role">' + esc(b[1]) + '</span></td><td data-l="Max rating">' + esc(b[2]) + '</td><td class="c" data-l="Bags">' + b[3] + '</td><td data-l="Register">' + money(b[4]) + '</td><td class="trk ' + b[5].toLowerCase() + '" data-l="Tracker">' + b[5] + '</td><td class="so" data-l="Cheaper Standout">' + (self ? '<span class="so-why">is a Standout</span>' : sos.join('<br>') || '—') + '</td></tr>';
     }).join('');
@@ -2308,7 +2295,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     U_GROUPS.forEach(function (g) {
       var items = T.list.filter(function (u) { return u.ch === g[0] && uShown(u); });
       if (!items.length) return;
-      h += '<section class="section u-group" id="' + T.pre + '-ch' + g[0] + '"><h3 class="u-ch">' + esc(g[1]) + '</h3><div class="grid">' + items.map(function (u) { return renderUnlock(u, T.pre); }).join('') + '</div></section>';
+      h += '<section class="section u-group" id="' + T.pre + '-ch' + g[0] + '"><h3 class="u-ch">' + (typeof g[0] === 'number' && g[0] >= 1 && g[0] <= 5 ? '<span class="exit">Exit ' + g[0] + '</span>' : '') + esc(g[1]) + '</h3><div class="grid">' + items.map(function (u) { return renderUnlock(u, T.pre); }).join('') + '</div></section>';
     });
     document.getElementById(key).innerHTML = h;
   }
@@ -2336,7 +2323,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
   var view = '';
   function viewFromHash(h) { if (h == null) h = location.hash.slice(1); return h === 'garage' || h.indexOf('g-') === 0 ? 'garage' : h === 'unlocks' || h.indexOf('u-') === 0 ? 'unlocks' : h === 'fun' || h.indexOf('f-') === 0 ? 'fun' : 'guide'; }
   function setToc() {
-    var list = view === 'garage' ? GARAGE_TOC : view === 'unlocks' || view === 'fun' ? tabToc(view) : [['gsearch', '🔍 Search']].concat(GUIDE_TOC);
+    var list = view === 'garage' ? GARAGE_TOC : view === 'unlocks' || view === 'fun' ? tabToc(view) : [['gsearch', 'Search']].concat(GUIDE_TOC);
     document.getElementById('toc').innerHTML = list.map(function (t) { return '<a href="#' + t[0] + '" data-toc="' + t[0] + '">' + esc(t[1]) + '</a>'; }).join('');
   }
   function setView(v) {
@@ -2350,7 +2337,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
     document.getElementById('garage').hidden = v !== 'garage';
     document.querySelectorAll('[data-view]').forEach(function (a) { if (a.getAttribute('data-view') === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     setToc();
-    document.title = (v === 'garage' ? 'Garage · ' : v === 'unlocks' ? 'Unlocks · ' : v === 'fun' ? 'Fun Stuff · ' : '') + 'GTA 6 Field Guide · gorgon.live';
+    document.title = (v === 'garage' ? 'Garage · ' : v === 'unlocks' ? 'Unlocks · ' : v === 'fun' ? 'Fun Stuff · ' : '') + 'Mile Zero · GTA 6 · gorgon.live';
     if (typeof tbSummary === 'function' && tbMore) tbSummary();
     observe();
   }

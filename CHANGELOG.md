@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased] — Mile Zero (branch `mile-zero`, becomes 4.0.0 only after owner approval)
+
+### Changed
+- **New name and look: Mile Zero.** Road-sign style: highway green and white, Overpass and Overpass Mono, flat colors with no glow or animated gradients. The synthwave hero is replaced by a green sign header with a "0" shield and one plain line.
+- Unverified is now a yellow warning diamond; section numbers are mile markers; Unlocks chapters are exit signs ("Exit 2 · Chapter 2"); locked cards say "Road closed" instead of a lock emoji.
+- Tab "Field Guide" renamed **Mechanics**; search box says "Search mechanics".
+- New app icon, favicon, manifest name ("Mile Zero · GTA 6") and theme colors.
+- (At release: bump the service worker cache and the version.)
+
 ## [3.0.0] — 2026-12-22
 
 ### Added

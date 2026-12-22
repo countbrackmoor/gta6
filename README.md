@@ -1,6 +1,8 @@
-# GTA 6 Field Guide
+# Mile Zero (GTA 6 guide)
 
-Fan reference for playing GTA 6 the Red Dead way. Sections run in play order: settings, controls, gunplay, hand-to-hand, stealth, Focus, the car-as-horse inventory, body upkeep, people, driving, wanted levels and heat, Criminal Profile, robberies and money. Three more tabs: **Unlocks** (gameplay unlocks by chapter), **Fun Stuff** (rare clothes, tattoos and easter eggs that don't change play) and **Garage** (standout vehicles, garages and car-buyer checklists).
+> Branch `mile-zero`: new name and road-sign look, pending approval. `main` is still the 3.0.0 design.
+
+Fan reference for playing GTA 6 the Red Dead way. The **Mechanics** tab runs in play order: settings, controls, gunplay, hand-to-hand, stealth, Focus, the car-as-horse inventory, body upkeep, people, driving, wanted levels and heat, Criminal Profile, robberies and money. Three more tabs: **Unlocks** (gameplay unlocks by chapter), **Fun Stuff** (rare clothes, tattoos and easter eggs that don't change play) and **Garage** (standout vehicles, garages and car-buyer checklists).
 
 **Live:** https://gorgon.live/gta6/ (the old /gta6-field-guide/ address forwards from the hub repo)
 
