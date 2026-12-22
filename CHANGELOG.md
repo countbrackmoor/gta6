@@ -3,6 +3,22 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.0] — 2026-12-22
+
+### Changed
+- **Mechanics order:** Settings, Controls, Driving, Gunplay, Hand-to-hand, Stealth, Focus, Gear, Wanted, Criminal Profile, Robberies, Money, People, Body, Activities. Section ids are unchanged, so old links still work.
+- Renamed "Your car is the horse" to **Gear & trunk** and "Focus = Dead Eye + Eagle Eye" to **Focus**; dropped the RDR2 comparisons from section intros and the header tagline.
+- New **Activities** section (fishing, scuba, Ultimate Edition activities, hurricanes, map fog), split out of Body.
+- "What jobs pay" moved from Money to **Robberies › What each job pays**.
+- Moved: tow trucks, the car meet and street-race car taking to **Garage › Owning cars › Finding good cars**; the stash-bag check ({l1}) to Robberies › Loot & stash; the Gruppe Sechs truck colors to Vault run; Simplified workouts to Body; "Things that bring them" to Wanted › How you get stars.
+- Merged duplicates: carry limit and the slung long gun; the pass-a-bag row into the partner glitch note.
+- **Garage tab order:** Owning cars, Picks, Garages, Selling, Standouts. The "I own" edition toggles moved to Owning cars.
+- Unlocks intro mentions free garages and cars. The hidden armory is now a Gear line only (unconfirmed).
+- Service worker cache `gta6-guide-4.4.0`.
+
+### Removed
+- Low-value unverified lines: phone animation skip, R3 optic view, the iguana crowd trick, the ricochet detail, robbing taxi drivers and RydeMe cash, gate buttons from the car, pushing or Focus-resetting a flipped car, filming a cop, the gym membership price, the weights trigger technique, shooting small in-store ATMs.
+
 ## [4.3.0] — 2026-12-22
 
 ### Added

@@ -1,6 +1,6 @@
 # GTA VI Guide
 
-"Greetings from Vice City", a fan reference for playing GTA 6 the Red Dead way. The **Mechanics** tab runs in play order: settings, controls, gunplay, hand-to-hand, stealth, Focus, the car-as-horse inventory, body upkeep, people, driving, wanted levels and heat, Criminal Profile, robberies and money. Three more tabs: **Unlocks** (gameplay unlocks by chapter), **Fun Stuff** (rare clothes, tattoos and easter eggs that don't change play) and **Garage** (standout vehicles, garages and car-buyer checklists).
+"Greetings from Vice City", a fan reference for playing GTA 6. The **Mechanics** tab runs in play order: settings, controls, driving, gunplay, hand-to-hand, stealth, Focus, gear and the trunk, wanted levels and heat, Criminal Profile, robberies, money, people, body upkeep and activities. Three more tabs: **Unlocks** (gameplay unlocks by chapter, free garages and cars), **Fun Stuff** (rare clothes, tattoos and easter eggs that don't change play) and **Garage** (owning and finding cars, picks, garages, selling, and every standout vehicle).
 
 **Live:** https://gorgon.live/gta6/ (repo `countbrackmoor/gta6`; the old /gta6-field-guide/ address forwards from the hub repo)
 
