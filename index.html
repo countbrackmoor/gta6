@@ -1124,7 +1124,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         <li><b>Wasted vs. Busted:</b> IGN says both cost the same (pocket cash plus a little checking); other guides list different losses for each.</li>
       </ul>
       <h4>Sources</h4>
-      <p>Garage: standout vehicle and garage lists from AlcastHQ; map links and Best Cars rankings, ratings, storage and registration costs from GTABoss; picks from GameSpot and Arekkz Gaming. Stealth tips from Sleepy Drago. Money plan, fences, car buyers, store takes, ATMs, hideouts and wanted-star states from GTABoss's money and wanted guides; star levels, heat icons and escaping from IGN's Wanted guide. Vault banks and takes from AlcastHQ's bank guide; vault-run tips and armored truck route maps from Mr Lore's “You've Been Robbing Banks WRONG” (YouTube), plus TweakTown's write-up of the same tips and AlcastHQ; loot and outfit tips from that video's comments.</p>
+      <p>Garage: standout vehicle and garage lists from AlcastHQ; map links and Best Cars rankings, ratings, storage and registration costs from GTABoss; picks from GameSpot and Arekkz Gaming. Stealth tips from Sleepy Drago. Hand-to-hand moves from GTA Boom and GameRant (both tested in game), plus qndzy's Instagram reel. Money plan, fences, car buyers, store takes, ATMs, hideouts and wanted-star states from GTABoss's money and wanted guides; star levels, heat icons and escaping from IGN's Wanted guide. Vault banks and takes from AlcastHQ's bank guide; vault-run tips and armored truck route maps from Mr Lore's “You've Been Robbing Banks WRONG” (YouTube), plus TweakTown's write-up of the same tips and AlcastHQ; loot and outfit tips from that video's comments.</p>
       <p>Unlocks and Fun Stuff name their sources on each entry, and only list a source we're sure carries that information.</p>
       <p>Also: allthings.how, gtabase, PC Gamer, GameSpot, gta6bible, Beebom, Insider Gaming, gamerfuzion, vulkk, Neon Lights Media, meowdb, Hazard (YouTube), keengamer, gamerblurb, Destructoid, TweakTown and others.</p>
       <p>Controls: change your scheme in game under Settings › Control Scheme. Default, Classic and Left-handed are the three presets, and buttons can't be rebound on console.</p>
@@ -1411,27 +1411,32 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         R('{cross} [hold]', 'Block', null, '{square} [hold]'),
         R('{cross} [tap]', 'Dodge, timed just before the hit, then attack straight away to counter', null, '{square} [tap]'),
         R('{l2} [hold]', 'Lock on / strafe'),
-        R('{r2}', 'Grab / clinch'),
+        R('{r2} [hold]', 'Grab / clinch'),
         R('[sprint] + {square}', 'Running attack', null, '[sprint] + {circle}'),
         R('[sprint] + {r2}', 'Running grab'),
         R('{circle} [mash]', 'Break free when pinned'),
         R('{triangle}', 'Counter or disarm when the prompt flashes while pinned')
       ], notes: [
         ['**Lucia** fights technical kickboxing/MMA. **Jason** is a heavy-hitting street brawler.'],
-        ['**Running attacks:** Jason clotheslines, dropkicks or spears depending on the angle. Lucia does a spinning single-leg kick, or a super kick if you hold {melee}.'],
-        ['**Holding** {melee} with a {lstick} direction changes the move. For Lucia it brings out her heavy spinning and hook kicks.']
+        ['**Running attacks:** Jason spears, dropkicks or clotheslines. Lucia does a running flying kick or knee (random), a tackle from behind, or a clothesline up close.'],
+        ['**Hold {melee}** for a heavy attack. From a bit of distance it\'s a kick.'],
+        ['**Lucia\'s kicks:** keep some distance, push {lstick} and hold {melee}. The direction picks the kick (super kick, spinning and flying kicks, roundhouse). Diagonally down from a step away is a knee that staggers them into the guillotine prompt.'],
+        ['**{r2} prompt mid-fight:** they\'re staggered. Press it for a guillotine choke, then mash {melee}.'],
+        ['**Finisher won\'t come out?** Tougher-looking NPCs need a few hits first, and stop attacking for a moment before you grab, or you\'ll just punch.', 'r']
       ]},
       { title: 'Grapple moves', conf: 'v', notes: [
         ['**Choke or throw:** mashing {melee} in a grab usually locks in a choke. For a throw, let go of {melee}, then press it again with a stick direction.', null, ['choke', 'throw']],
-        ['**Throws (both):** in the clinch, push {lstick} toward a wall, door, railing or water and press {r2} again.', null, 'throw'],
+        ['**Throw them anywhere:** while holding the grab, push {lstick} any direction and press {r2} again. Aim at a wall, door, railing or water to slam them into it.', null, 'throw'],
         ['**Jason · take the back:** hold {melee} in the clinch to spin behind them.', null, 'back'],
         ['**Jason · German suplex:** from behind, let go of {melee}, pull {lstick} back and press {melee} once. Instant knockout.', null, 'suplex'],
         ['**Jason · Lift Slam:** push {lstick} toward a wall and press {r2}. He locks a guillotine; mash {melee} to lift and slam. Instant knockout.', null, 'lift'],
-        ['**Jason · Scoop Slam / Rock Bottom:** in the clinch, hold {l2}, push {lstick} down-right and press {melee} twice. An injured opponent gets the Scoop Slam; a healthy one gets a Rock Bottom-style slam.', null, 'scoop'],
+        ['**Jason · body slam:** grab face-to-face, push {lstick} up and press {melee}. Wear them down first.', null, 'scoop'],
+        ['**Jason · scoop slam:** grab face-to-face, push {lstick} left or right and press {melee}.', 'r'],
+        ['**Jason · Rock Bottom:** dodge an attack with {guard}, then press {melee} straight away.', null, 'rockbottom'],
         ['**Lucia · flying triangle choke:** pull {lstick} straight back and press {melee}, then mash it. A near-certain knockout one-on-one, but it leaves you open to a group.', null, 'triangle'],
         ['**Lucia · front choke:** hold {melee} in the clinch.', null, 'frontchoke'],
-        ['**Single-leg takedown / hip toss:** push {lstick} down-left and hold {melee}. Weight, health and distance decide which you get.', null, 'singleleg'],
-        ['**Arm break:** push {lstick} diagonally down and press {melee} to trip them, then straight down and {melee} to break the arm (standing or on the ground, by context). Keep tapping {melee} instead to hit them while they\'re down.', 'r', 'armbreak']
+        ['**Lucia · rear choke:** {r2} from behind. She kicks the back of their leg, then chokes.', 'r'],
+        ['**Lucia · arm break:** keep {r2} held and mash {melee} for a standing break, or after a takedown pull {lstick} back and tap {melee}.', null, 'armbreak']
       ]}
     ]},
 
@@ -1900,10 +1905,10 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { i: [['r2', 'tap']], t: 'Grab them with {r2}.' },
       { i: [['melee', 'mash']], t: 'Mash {melee} to lock in and fill the choke.' }
     ]},
-    'throw': { name: 'Throw (wall, rail, door, water)', who: 'Both', steps: [
-      { i: [['r2', 'tap']], t: 'Grab them with {r2}.' },
-      { i: [['lstick', 'up']], t: 'Push {lstick} toward the wall, railing, door or water.' },
-      { i: [['lstick', 'up'], ['r2', 'tap']], t: 'Press {r2} again to throw them into it.' }
+    'throw': { name: 'Throw', who: 'Both', steps: [
+      { i: [['r2', 'hold']], t: 'Hold {r2} to grab them.' },
+      { i: [['r2', 'hold'], ['lstick', 'up']], t: 'Push {lstick} the way you want them to go (a wall, railing, door or water slams them into it).' },
+      { i: [['lstick', 'up'], ['r2', 'tap']], t: 'Press {r2} again to throw them.' }
     ]},
     back: { name: 'Take the back', who: 'Jason', steps: [
       { i: [['r2', 'tap']], t: 'Grab them with {r2}.' },
@@ -1921,11 +1926,14 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { i: [['melee', 'mash']], t: 'Mash {melee} to lift them.', f: 'lwLift', c: { wall: true, arc: [210, 150, 226, 96, 196, 50] } },
       { i: [], res: true, t: 'Slam: instant knockout.', f: 'lwSlam', c: { wall: true, burst: [208, 168], word: [192, 64, 'KO!'] } }
     ]},
-    scoop: { name: 'Scoop Slam / Rock Bottom', who: 'Jason', steps: [
-      { i: [['r2', 'tap']], t: 'Grab them with {r2}.', f: 'clinch' },
-      { i: [['l2', 'hold'], ['lstick', 'downright']], t: 'Hold {l2} and push {lstick} down-right.', f: 'scSetup' },
-      { i: [['l2', 'hold'], ['lstick', 'downright'], ['melee', 'twice']], t: 'Press {melee} twice to lift.', f: 'scLift', c: { arc: [196, 120, 176, 66, 120, 76] } },
-      { i: [], res: true, t: 'Injured opponent: Scoop Slam. Healthy: Rock Bottom-style slam.', f: 'scSlam', c: { burst: [150, 174] } }
+    scoop: { name: 'Body slam', who: 'Jason', steps: [
+      { i: [['r2', 'hold']], t: 'Wear them down, then hold {r2} to grab them face-to-face.', f: 'clinch' },
+      { i: [['r2', 'hold'], ['lstick', 'up'], ['melee', 'tap']], t: 'Push {lstick} up and press {melee} once.', f: 'scLift', c: { arc: [196, 120, 176, 66, 120, 76] } },
+      { i: [], res: true, t: 'Body slam.', f: 'scSlam', c: { burst: [150, 174] } }
+    ]},
+    rockbottom: { name: 'Rock Bottom', who: 'Jason', steps: [
+      { i: [['guard', 'tap']], t: 'Dodge their attack with {guard}.' },
+      { i: [['melee', 'tap']], t: 'Press {melee} straight away: Jason grabs and slams them.' }
     ]},
     triangle: { name: 'Flying triangle choke', who: 'Lucia', steps: [
       { i: [['r2', 'tap']], t: 'Grab them with {r2}.', f: 'clinch' },
@@ -1937,15 +1945,10 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { i: [['r2', 'tap']], t: 'Grab them with {r2}.' },
       { i: [['melee', 'hold']], t: 'Hold {melee}.' }
     ]},
-    singleleg: { name: 'Single-leg takedown / hip toss', who: 'Both', steps: [
-      { i: [['r2', 'tap']], t: 'Grab them with {r2}.', f: 'clinch' },
-      { i: [['lstick', 'downleft'], ['melee', 'hold']], t: 'Push {lstick} down-left and hold {melee}: shoot for the leg.', f: 'slShoot' },
-      { i: [], res: true, t: 'Takedown, or a hip toss depending on their weight, health and distance.', f: 'slDown', c: { burst: [196, 174] } }
-    ]},
-    armbreak: { name: 'Arm break', who: 'Not confirmed', warn: 'Unverified input: it\'s still on the in-game check sheet, and which diagonal trips them isn\'t confirmed.', steps: [
-      { i: [['r2', 'tap']], t: 'Grab them with {r2}.' },
-      { i: [['lstick', 'downright'], ['melee', 'tap']], t: 'Push {lstick} diagonally down and press {melee} to trip them.' },
-      { i: [['lstick', 'down'], ['melee', 'tap']], t: 'Straight down and {melee} to break the arm (or keep tapping {melee} to hit them).' }
+    armbreak: { name: 'Arm break', who: 'Lucia', steps: [
+      { i: [['r2', 'hold']], t: 'Hold {r2} to grab them face-to-face.' },
+      { i: [['r2', 'hold'], ['melee', 'mash']], t: 'Keep {r2} held and mash {melee}: standing arm break.' },
+      { i: [['lstick', 'down'], ['melee', 'tap']], t: 'Or after a takedown, pull {lstick} back and tap {melee}: arm break on the ground.' }
     ]},
     sleeper: { name: 'Choke from behind', who: 'Both', steps: [
       { i: [['crouch', 'tap']], t: 'Crouch with {crouch} and sneak up behind them.', f: 'zCrouch' },

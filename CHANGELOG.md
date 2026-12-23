@@ -3,6 +3,20 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.4.1] — 2026-12-23
+
+### Changed
+- **Hand-to-hand** checked against GTA Boom and GameRant (both tested in game) and qndzy's reel. Fixed: Lucia's arm break (standing: keep {r2} held and mash; ground: stick back + tap after a takedown), Rock Bottom (a counter after a dodge), Jason's body slam (stick up, replaces the L2 scoop-slam input), running attacks (Lucia: running flying kick or knee, tackle from behind, clothesline). Throws work in any stick direction; grab is a hold.
+- Move demos updated (throw, body slam, arm break; new Rock Bottom).
+- Service worker cache `gta6-guide-4.4.1`.
+
+### Added
+- Heavy attack on hold, Lucia's directional kicks and knee, the mid-fight {r2} guillotine prompt.
+- Unverified (GTA Boom only): scoop slam, Lucia's rear choke, why a finisher won't come out.
+
+### Removed
+- Single-leg takedown / hip toss (neither tested guide lists it).
+
 ## [4.4.0] — 2026-12-22
 
 ### Changed
