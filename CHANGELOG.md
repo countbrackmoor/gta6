@@ -3,6 +3,38 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.7.0] — 2026-12-23
+
+Research pass over the open in-game checks. A line loses its Unverified tag only with two independent sources, IGN, or an in-game check behind it.
+
+### Added
+- Fun Stuff: Dumpster Lawyer (Dumpster K17 MCD pistol and a hiding place).
+- Stealth: buttons for tagging (D-pad Right while aiming) and whistling (L2, then Triangle); alarm check by the red badge on a door's prompt.
+- Hand-to-hand: a perfect dodge gives back stamina; what Square does to bystanders.
+- Gear: change your loadout from the driver's seat.
+- Criminal Profile: no surrendering at Psycho, and the two warnings before Irredeemable (IGN).
+- Body: skipped workout windows cost progress; Focus never drops; four levels per stat.
+- Activities: what fishing is for, with Cal's dares.
+- Known conflicts: the green shades on the robbery map; Jason's scoop slam input.
+
+### Changed
+- More than 50 lines confirmed and untagged across Settings, Driving, Stealth, Focus, Gear, Wanted, Robberies, ATMs, Money, Activities, Unlocks, Fun Stuff and Garage. Lines that were only partly confirmed are split, and the open half keeps its tag.
+- Checked in game: tapping D-pad Down shows what your loot is worth; point-blank shots auto-hit with aim assist on; Focus colors; vehicle menu; refill packs; bash bars only at One-Eyed Willie's.
+- Robberies: stores close for 4 or 12 in-game hours, then the take refills over days (IGN). Bags in your own car's trunk are safe (IGN). Payday loan alarms can be switched off; expect the alarm at a bank (IGN).
+- ATMs: usual payout is about $7,000–$8,000; Yasmani's marked ones about $10,000–$13,000.
+- Money: Family Savings perks by goal. The $2,000 payout at the first goal is now marked as disputed.
+- Garage: Scuttlebutt Drive is the reward for Cal's five fishing dares, not a Chapter 1 mission. Two-car Randy runs explained (the tracker ignores your partner's driving).
+- Unlocks: Freddie's compound is tunnel first, water tower second. Kenton's gear opens after his call. The Crosstown mural is on a train.
+- Fun Stuff: the Evergreen Cabin code needs both emails; Chapter 3 Unique weapons have names and exact spots; Tommy's easter egg has 12 substations after the tower.
+
+### Removed
+- Wanted: "a mask alone flags your appearance" (contradicted by several guides) and witnesses livestreaming crimes.
+- Stealth: Molotovs alerting later; garage doors never tripping alarms.
+- Known conflicts settled: bank alarms, bash bars, Moses' request list, Scuttlebutt Drive, Fleeca Downtown's take.
+
+### Internal
+- Service worker cache `gta6-guide-4.7.0`.
+
 ## [4.6.1] — 2026-12-23
 
 ### Changed
