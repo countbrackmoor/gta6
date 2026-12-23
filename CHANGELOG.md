@@ -3,6 +3,14 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.8.1] — 2026-12-23
+
+### Changed
+- Loot & stash: "Fast cars often have little or no trunk space" is replaced by size with examples: Jugular 4 bags, Toros and Kamacho 6, DriveShaft Youga van 10. The unverified "2–4 for most vehicles" is dropped.
+
+### Internal
+- Service worker cache `gta6-guide-4.8.1`.
+
 ## [4.8.0] — 2026-12-23
 
 The rest of the IGN tip check (sections D and E). All of it is from IGN.
