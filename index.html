@@ -1355,6 +1355,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Tap {down}** to bring up the HUD if you have it set to Dynamic: cash, and in a car its fuel, nitrous and engine health.', 'v'],
         ['It also shows what the loot you\'re carrying is worth.', 'v'],
         ['It shows the time too.', 'r'],
+        ['While holding {down}, press {r3} to set a waypoint to a nearby landmark.', 'v'],
         ['The radio and podcasts keep playing on foot through headphones.', 'v'],
         ['You can **walk with the phone out**.', 'r']
       ]}
@@ -1375,6 +1376,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Speed limiter (PS5):** press {r2} only to the point where the adaptive trigger pushes back and hold it there. You cruise at about the area\'s speed limit, which helps you stay out of trouble with the police. It needs trigger resistance, so it doesn\'t apply to Xbox controllers.'],
         ['**Vehicle menu:** hold {left} (listed on the Control Scheme screen).', 'v'],
         ['**Gas station repairs** (pump › Services › Repair) fix the body only; engine damage stays. For a full repair use a Pay \'n\' Spray, a mod shop or the Scooter Bros app.'],
+        ['**Flip a car:** walk into it to push, and hold {square} to charge a shove. Works on small beached boats too.', 'v'],
         ['**Ghost-ride:** hold {l2}<+>{r2} for a burnout and double-tap {triangle}; the car keeps going without you. Good for drawing off police or a gang hideout.', 'v'],
         ['Owning, registering and storing cars, where to find good ones, plus every standout vehicle and garage: see the **Garage** tab at the top.']
       ]},
@@ -1470,6 +1472,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['Drop an alerted enemy before they shout or shoot. In a small camp everyone hears it; in a big camp, only those nearby.', 'r'],
         ['**Melee knockouts on armed enemies:** 2 hits if they hold a pistol or SMG, 1 with a long gun, 1 if they\'re crouched or seated.', 'r'],
         ['**Partner takedowns:** if your partner sees you choking someone with another enemy close by, they take that one down.', 'v'],
+        ['**Dogs:** fire at the ground near an attack dog to scare it off. Pet snacks distract guard dogs.', 'v'],
         ['**Partner sync shot:** tag two enemies and your partner shoots the second when you fire.', 'r'],
         ['**Alarm check:** a red badge on a door\'s prompt means breaking it open sets off the alarm. In Focus, white doors have no alarm, red doors do, and a door that isn\'t highlighted can\'t be opened.', 'v'],
         ['**Cameras:** a green light means you\'re fine; red means you\'ve been caught (the camera heat icon). Shoot it before it turns red, or wipe the footage in the office. Round glass-dome cameras are often cloud-linked, so shoot those first.', 'r']
@@ -1480,9 +1483,13 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { title: 'How it works', conf: 'v', wide: true, notes: [
         ['**In combat:** time slows and the purple meter drains. Slow-mo targeting in gunfights unlocks during Chapter 1.'],
         ['**Red markers** are lethal (head, heart). **Yellow markers** are non-lethal (limbs, disarm).'],
-        ['**Out of combat:** no drain. Highlights cameras, alarm panels, safe codes, valuables, police and points of interest. This is your robbery scouting tool.'],
+        ['Vehicles show target spots too: tires and engine on cars, engine and rotors on helicopters.', 'v'],
+        ['**Out of combat:** the meter doesn\'t drain. Highlights cameras, alarm panels, safe codes, valuables, police and points of interest. This is your robbery scouting tool.'],
+        ['When you aren\'t aiming, Focus lasts 30 seconds. Stop early and you can restart it at once; run it out and there\'s a 2-second wait. Driving fast cuts it to as little as 10 seconds.', 'v'],
         ['**Level it up:** meditation spots and focus activities such as basketball, pool, golf and fishing.'],
         ['The two **shooting ranges** also raise Focus: Gold on all six challenges at each one.', 'v'],
+        ['At Professional or Hardened, small good deeds also train Focus: binning trash, feeding Jason\'s snake, helping strangers.', 'v'],
+        ['**Permanent boosts:** 12 one-off raises to max Health, Stamina or Focus. ((Where to find them|#u-stat-boosts))', 'v'],
         ['Focus has **4 levels**, and each one is permanent. **11 meditation spots** make up the 18 meditations for the trophy. ((Locations|#u-meditation))'],
         ['**Refill faster:** coffee or tea, cigarettes, adrenaline.'],
         ['Showering or washing at a sink, sleeping, and items marked with an eye also boost Focus. A higher Focus stat recharges faster and lasts longer.', 'r'],
@@ -1499,6 +1506,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Carry limit:** 2 sidearms + 2 long guns (confirmed by an in-game tip), one long gun slung on your back and one in hand, plus a melee weapon, throwables and a few consumables.'],
         ['**The trunk** is your mobile armory. Walk up and interact to swap, and grab heavy gear before the fight, not during it.'],
         ['**Ammu-Nation Weapon Locker** moves guns into or out of your personal car\'s trunk.'],
+        ['The locker won\'t open while you\'re carrying looted weapons. Store them in your trunk or drop them first.', 'v'],
         ['Ammu-Nation sells ammo and explosive refill packs you can use from the trunk on the go.', 'v'],
         ['**Trunk wardrobe:** outfits stored there let you change mid-chase and drop the clothing description.'],
         ['The trunk holds up to **5 outfits and 3 hats**.'],
@@ -1517,7 +1525,8 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         R('{triangle}', 'Quick adrenaline'),
         R('{circle}', 'Drop highlighted weapon')
       ], notes: [
-        ['The **Items** tab holds masks, sunglasses, caps, outfits and bags. That is your disguise kit.']
+        ['The **Items** tab holds masks, sunglasses, caps, outfits and bags. That is your disguise kit.'],
+        ['You can carry 5 Zombix, and they heal more when you\'re low. Adrenaline overfills all three bars.', 'v']
       ]}
     ]},
 
@@ -1525,6 +1534,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { title: 'How you get stars', conf: 'v', notes: [
         ['A crime counts once it\'s **reported**: a cop sees it, a witness calls it in (you can often watch them do it), someone blames you for something nearby, or it\'s big enough that dispatch sends units straight away (explosions, high-security areas, stealing a plane).'],
         ['Because it\'s report-based, response times vary a lot, and crimes nobody sees may never earn a star.', 'v'],
+        ['Someone calling the police? Press {square} next to them to slap the phone away.', 'v'],
         ['One or two gunshots, or a few seconds of alarm, don\'t call police. Gang camps call in units about 1.5–2 minutes into sustained shooting; jewelry stores get a much faster response.', 'r'],
         ['**Things that bring them:** a tracked car driven too slowly, open carry (people back off, scatter or call it in), and going in loud, which makes police more aggressive.', 'v'],
         ['You can\'t equip a weapon in your own neighborhood.', 'r'],
@@ -1573,6 +1583,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Map arrow:** a black ring around it means you\'re hidden, white means you\'re being chased. It also shows how much noise you\'re making. Break line of sight mid-fight to slip back into stealth.', 'r'],
         ['Firing an **unsuppressed** gun while police are searching shows them exactly where you are.', 'r'],
         ['**Split up as a distraction:** hold {right}, then press {triangle}. Your partner texts when they\'re clear to meet back up.', 'v'],
+        ['If your partner has a bag when you split up, they\'ll offer to fence it once they\'re clear.', 'v'],
         ['In a parked car, duck to hide with {circle}. Laying low anywhere (a bar, a meal, a safehouse) works while the search runs down.', 'r'],
         ['**Multistory parking garages** turn white stars light gray. Climb a few floors, Slim Jim a parked car, start it, kill the engine and hold {circle} to hide. Elevators (garages, hotels) buy time too.', 'r'],
         ['Cleared your appearance but a cop tells you to leave? Talk to defuse it; running starts a pursuit.', 'r']
@@ -1585,6 +1596,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['You can move between the first four tiers. **Staying Psycho too long tips you into Irredeemable, which is permanent.**'],
         ['It reads context: petting dogs for an hour won\'t wash off a massacre.'],
         ['At low tiers, ordinary NPCs treat you very differently.'],
+        ['A bystander who picks a fight with you, or you with them, through the talk prompts counts as an enemy, so a fistfight won\'t hurt your profile. Hitting pedestrians with a car will.', 'v'],
         ['Only crimes that are **witnessed or reported** count. If nobody sees it and no alarm goes off, it stays off your record.'],
         ['At Psycho or Irredeemable, police won\'t let you surrender. Near Irredeemable, time slows and the Psycho emoji cracks: you get two of these warnings.', 'v'],
         ['A wanted level alone doesn\'t change your profile; how you deal with the cops does.', 'r']
@@ -1596,6 +1608,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Snap Gun:** picks locked doors without tripping their alarm: work {lstick} until the lock turns purple, then pump {r2}. ((How to unlock|#u-snap-gun))', null, null, 3],
         ['**Dye Pack Jammer:** fences won\'t buy marked bills without it. ((How to unlock|#u-dye-jammer))', null, null, 3],
         ['**Vaults** at the big banks (see Vault run). ((How to unlock|#u-vaults))', null, null, 4],
+        ['**Reinforced doors** at banks and payday loans can\'t be kicked in or picked. Bring sticky bombs.', 'v', null, 3],
         ['**Kit:** a suppressor on every gun you\'ll use, masks (gun-store neckwear) and spare outfits in the trunk. Scope the target first: entrances, exits and security, and the building layout on the map.']
       ]},
       { title: 'What each job pays', conf: 'r', rows: [
@@ -1621,7 +1634,8 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         'Marked bills burst a dye pack if you go too far without the Jammer.',
         'A store you hit closes for 4 in-game hours, or 12 after a bigger robbery (a clock on its map icon). Its take then refills over 2–6 in-game days for chains, 3–8 for independents, and 2–12 for banks and payday loans.'
       ], notes: [
-        ['**Bring your partner:** press {triangle} on a robbery\'s map icon to invite them. Bigger jobs are easier with two.', 'v']
+        ['**Bring your partner:** press {triangle} on a robbery\'s map icon to invite them. Bigger jobs are easier with two.', 'v'],
+        ['**Register empty?** Aim at the clerk again. They may give you the safe code or point you to the back.', 'v']
       ]},
       { title: 'Vault run', conf: 'v', ch: 4, wide: true, notes: [
         ['**Truck routes:** Gruppe Sechs armored vans loop on set routes between the vault banks in Downtown Vice City and Ocean Beach, so patrol those two areas. ((Route maps at 0:46 in Mr Lore\'s video|https://youtu.be/BU9A751qzEs?t=46))'],
@@ -1666,6 +1680,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       { title: 'ATMs', conf: 'r', wide: true, notes: [
         ['Break the cash cassettes out by dragging the ATM or with explosives (in-game tip).', 'v'],
         ['**About 100 outdoor ATMs** can be pulled; ones inside buildings can\'t. Possible from Chapter 1, but they pay far better from Chapter 3, once dye packs stop being a problem and better fences open. With a winch fitted, nearby ATMs show on the minimap.', 'v'],
+        ['Every towable ATM is on the main map as a green ATM icon. Camera setting 3 (hold {down}) shows the cash boxes flying out best.', 'v'],
         ['**You need a tow truck or a winch.** Tow trucks show up in traffic and at police impound lots (one on Key Lento in Chapter 1).', 'r'],
         ['**Winch:** fits some larger vehicles you own (Bodywork › Towing › Winch), so register yours first (Chapter 2). It\'s $1,615 at Rideout Customs and Euroform Automotive, $1,795 at Wasteland Off-Road and Vice Vinyl. Some shops list $1,595 if the car doesn\'t need the $200 bodywork restoration first. The Canis Gunrunner Kamacho comes with one.', 'v'],
         ['**Pull it:** reverse until the cable hooks (an Unhook prompt appears), then floor it, easing off and pulling again until it rips loose. Police are alerted the moment it comes free, so plan your route; open roads beat downtown.', 'v'],
@@ -1682,10 +1697,12 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     { id: 'money', title: 'Money', nav: 'Money', intro: 'Push the story instead of grinding early: better buyers and bigger jobs open each chapter. Selling cars is in the Garage tab.', cards: [
       { title: 'Money plan by chapter', conf: 'r', wide: true, notes: [
         ['**Chapter 1: don\'t grind.** Buy a tactical rifle ($900) and body armor ($250), then put spare cash into Family Savings.'],
+        ['**Quick early cash:** *Find the Lost Drugs* (after *Buck Me*; four spots, about $900 each, sell to Donnie), Kenton\'s three dive sites (about $2,600 in all), and the crashed plane in a field south of Hamlet.', 'v', null, 1],
         ['**Family Savings goals:** $10,000 gets you 20% off RydeMe, $100,000 gets 20% off garages and $500,000 gets 10% off liveries.', 'v'],
         ['Goals also raise your checking limit, from $15,000 to $100,000 at the $10,000 goal. Sources disagree on the first goal ($5,000): one says it pays $2,000, two list no perk.', 'r'],
         ['**Chapter 2:** Lucia\'s *Earn Cash* task ($5,000) points you at Stick Ups: diners, liquor, gas, convenience, grocery, fast food and thrift stores. Small grabs, but a diner with a hostage came to about $1,265.', 'r', null, 2],
         ['**Chapter 2 races:** first in Gellhorn Raceway\'s *Keep It PG* Basic Loop paid $5,000; Thrillbilly Mud Club races (through Billy) pay prize money too.', 'r', null, 2],
+        ['Once Dunk is your fence, he marks small drug stashes on your map (purple pill icons).', 'v', null, 2],
         ['**Late Chapter 2 into 3:** once Jason recovers, Smash \'n\' Grabs at jewelry stores and pawn shops replace Stick Ups. Rotate areas while hit stores refill.', 'r', null, 2],
         ['**Chapter 3 is the jump:** *Credit Check* opens the small banks, Tyrone and Yasmani pay far better, Randy buys Wish List cars, Pay \'n\' Spray buys standard-tracker cars, and *Hit \'N Run VC* street races pay prize money.', 'r', null, 3]
       ]},
@@ -1693,10 +1710,11 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         R('#Brian\'s lockup', 'Narcotics, jewelry and marked bills all Very Low. South Key Lento, after *Lab Fees*; gone after Chapter 1.'),
         R('#Donnie\'s trailer', 'Narcotics Low; jewelry and bills Very Low. Key Lento, after *Coming Home*; gone after Chapter 1.'),
         R('#Dunk\'s Trailer', 'Narcotics and jewelry Low; bills Very Low. Trailer park near Freedom Tattoo, Port Gellhorn; goods go in the trunk of his car. ((How to unlock|#u-fence-dunk))', 'v', null, null, 2),
-        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot. La Perle. ((How to unlock|#u-fence-tyrone))', 'v', null, null, 3),
-        R('#Yasmani', 'Jewelry and bills **High**; narcotics Medium. Pays cash on the spot, and more jobs for him raise his rates. Little Cuba. ((How to unlock|#u-fence-yasmani))', 'v', null, null, 3)
+        R('#Tyrone', 'Narcotics **High**; jewelry and bills Medium. Pays cash on the spot, and his side missions raise what he pays. La Perle. ((How to unlock|#u-fence-tyrone))', 'v', null, null, 3),
+        R('#Yasmani', 'Jewelry and bills **High**; narcotics Medium. Pays cash on the spot, and his side missions raise what he pays. Little Cuba. ((How to unlock|#u-fence-yasmani))', 'v', null, null, 3)
       ], notes: [
         ['The early fences take goods through a drop box and pay after.', 'v'],
+        ['Hover over a fence on the map while carrying goods to see what they pay.', 'v'],
         ['Narcotics come from the 40 gang operations (yellow on the map; one is Ultimate Edition only).', 'v'],
         ['In Chapter 1 fence money arrives in Jason\'s mailbox; later it goes straight to BuckMe.', 'r'],
         ['From Chapter 3, split runs by loot: narcotics to Tyrone, jewelry and bills to Yasmani.', 'r', null, 3],
@@ -1758,6 +1776,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
         ['**Keep it up:** miss too many workout windows and Strength and Cardio slip. Focus never drops. Each stat has four levels, tracked separately for Jason and Lucia.', 'v'],
         ['**Sleep:** skipping it for a couple of days slows health and stamina refill, and the characters visibly look worn out.'],
         ['**Diet:** overeating adds weight, and it shows. Food and drink give short buffs on top of your trained base: protein bars and soda for stamina, coffee and tea for Focus.'],
+        ['Water plus an apple gives all three stats a quick temporary boost.', 'v'],
         ['**Check stats:** {touchpad} › Jason & Lucia › pick a character › scroll down.'],
         ['The phone\'s **Fitness** app shows your stats and logs each workout.']
       ]}
@@ -1809,7 +1828,8 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       ['Pick one: the teller drawers hold most of the money, the safe is the quicker grab.', 'v'],
       ['Back-room guards won\'t surrender and show blue in Focus; take them from behind ({r2} [hold] → {melee}).', 'r'],
       ['About 90 seconds before high-security cloud cameras alert police.', 'r'],
-      ['Payday loan alarms can be switched off, sometimes from the back rooms before anything trips (Snap Gun). At a bank, expect the alarm.', 'v']
+      ['Payday loan alarms can be switched off, sometimes from the back rooms before anything trips (Snap Gun). At a bank, expect the alarm.', 'v'],
+      ['At payday loans, threaten the guard first, then keep the pressure on the clerks, or they close the shutters and sound the alarm.', 'v']
     ]},
     { tier: 'Vault', ch: 4, name: 'Large-bank vaults', take: 'Eight vault banks, $65,000–$205,000 each', notes: [
       ['**The eight:** Lombank Downtown and Lombank Ocean Beach $135,000–$205,000; Fleeca VCIA and Fleeca Downtown $100,000–$150,000; Shorefront Ocean Beach $95,000–$140,000; Fleeca Ocean Beach and the second Lombank Ocean Beach $75,000–$135,000; Fleeca Tequesta $65,000–$110,000.', 'v'],
@@ -2183,6 +2203,22 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       src: [['VGC', 'https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/'], ['PowerPyx', 'https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/']],
       see: [['Activities', '#activities']],
       notes: [['After the mission, wait for Kenton\'s call: it marks more wrecks and makes the gear available.', 'v']] },
+    { id: 'stat-boosts', name: 'Permanent stat boosts (12)', kind: 'Stats', ch: 1,
+      gets: 'Twelve permanent raises to max Health, Stamina or Focus, on top of training.',
+      where: 'Across Leonida', when: 'From Chapter 1; some open in Chapter 2 or later', how: 'Side missions, one-off finds and challenges. Each is in the list below.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Permanent_Stat_Boosts']], see: [['Focus', '#focus'], ['Body', '#body']],
+      list: [['The Final Flush · Stamina', 'From Chapter 1. Scan a “Stop! Don\'t Flush” poster in a public restroom (one is in north Corsair Key) and reply “Truth” to the text. At the end, ignore the warnings and flush yourself'],
+        ['Shipping container · Stamina', 'East side of Lake Tallaloko, by the Weed Grow\'s south fence: eat what\'s on the table in the open orange container, then finish the maze'],
+        ['McKittrick Farm · Stamina', 'Frogswater. Help Kyle twice, then eat the strawberry he offers'],
+        ['UFO abduction · all three', 'Chapter 2, Kelly County after 10 pm: find the abandoned car, help the woman, sleep later, then finish the mission near Hamlet'],
+        ['Circles of Hell · Health', 'Port Gellhorn at night, the red-lit garage north of the Stash House. Also gives the Hellspawn Comshot 12 and a shirt'],
+        ['Mill Station Radar Base · Health', 'Grassrivers, north of Watson Bay. Inject the Experimental Drug in the lab; only that character gets it. The Hostile Super400 shotgun is here too'],
+        ['Iguana hunt · Focus', 'Woods off the main road east of Port Gellhorn. Win the challenge'],
+        ['IAA Black Site · Focus', 'Finish *President Russo\'s Bunkers* (starts at the Friends of Freedom memorial, Downtown Vice City), then sit in the chair at the site northwest of Big Pines'],
+        ['Bret\'s Target Deck 12 · Focus', 'Jason only, after *Coffee Break* (Chapter 2): Northern Silver Coyote, Soot-Spotted Cottontail, Albino Spectacled Caiman'],
+        ['Meditation spots · Focus', '11 spots. ((Locations|#u-meditation))'],
+        ['Rodgers Ranch range · Focus', 'North Port Gellhorn, $5: Gold on all six challenges'],
+        ['Griffin range · Focus', 'North of Balsero, $5: Gold on all six challenges']] },
     { id: 'meditation', name: 'Meditation spots (11)', kind: 'Activity', ch: 1,
       gets: 'Permanent Focus boosts. 11 spots: the tutorial at Jason\'s house, a Chapter 2 backup if you missed it, eight that Jason and Lucia each do separately, and Ascent, which they do together. That makes the 18 for the *Positive Mental Attitude* trophy.',
       where: 'Mostly wild spots in Kelly and Lummox counties', when: 'After Lucia\'s meditation tutorial: on Jason\'s dock after *Down to Earth* (Chapter 1), or her text after *Coffee Break* (Chapter 2)',
@@ -2265,11 +2301,11 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       src: [['AllThingsHow', 'https://allthings.how/gta-6-key-cloner-how-to-get/'], ['games.gg', 'https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-the-key-cloner/']],
       see: [['Garage › Owning cars', '#g-rules']] },
     { id: 'fence-tyrone', name: 'Tyrone (fence)', kind: 'Fence', ch: 3,
-      gets: 'The best narcotics fence. Pays cash on the spot. Rates are under Money › Fences.',
+      gets: 'The best narcotics fence. Pays cash on the spot; his side missions raise what he pays. Rates are under Money › Fences.',
       where: 'La Perle', when: 'Chapter 3', how: 'Story mission *Here, Kitty Kitty*.',
       src: [['gta6heists.com', 'https://www.gta6heists.com/robberies/fences'], ['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/'], ['gta6.laftel.io', 'https://gta6.laftel.io/']], see: [['Money › Fences', '#money']] },
     { id: 'fence-yasmani', name: 'Yasmani (fence)', kind: 'Fence', ch: 3,
-      gets: 'The best jewelry and marked-bill fence. Pays cash on the spot; more jobs for him raise his rates.',
+      gets: 'The best jewelry and marked-bill fence. Pays cash on the spot; his side missions raise what he pays.',
       where: 'Little Cuba', when: 'Chapter 3', how: 'Story mission *Boobie Time*.',
       src: [['Beebom', 'https://beebom.com/how-to-get-snap-gun-gta-6/'], ['PowerPyx', 'https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/']], see: [['Money › Fences', '#money']] },
     { id: 'garage-fence', name: 'Fencing from your garage', kind: 'Feature', ch: 3,
@@ -2371,6 +2407,36 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
       where: 'A man calling out of dumpsters in back alleys around Vice City and Vice Beach', when: 'No chapter listed',
       how: 'Three meetings. First he asks for pills (Zombix works). Next, with a low wanted level, he lets you hide in the dumpster until the police give up. Last, carry a stash bag of drugs or jewelry and give him a share for the pistol.',
       src: [['PowerPyx', 'https://www.powerpyx.com/gta-6-all-weapon-variants-locations/'], ['Magic Game World', 'https://www.magicgameworld.com/gta-6-dumpster-lawyer-dumpster-k17-mcd/']] },
+    { id: 'tower-eggs', name: 'Communications tower eggs', kind: 'Easter egg', ch: 0,
+      gets: 'A hidden scene.',
+      where: 'The large communications tower north of Hamlet', when: 'No chapter listed',
+      how: 'Climb to the top (8–10 minutes) and throw one of the painted eggs from the nest. There\'s a parachute on the next platform for the way down.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Easter_Eggs,_References,_and_Secrets']] },
+    { id: 'jet-ski-dog', name: 'Jet ski rescue dog', kind: 'Easter egg', ch: 0,
+      gets: 'The Sports Wrap Shades, and maybe a wallet with $1,218.',
+      where: 'Leonida Bay, west of Key Lento', when: 'No chapter listed',
+      how: 'Swim away from your boat and wait. The dog takes you to a beach with the shades in a lockbox by the overturned boat. Play fetch and he may bring the wallet.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Easter_Eggs,_References,_and_Secrets']] },
+    { id: 'marbelle', name: 'Foggy Marbelle Hotel', kind: 'Easter egg', ch: 0,
+      gets: 'A nod to classic horror games.',
+      where: 'South edge of Crosstown, Vice City', when: 'No chapter listed',
+      how: 'Go in at the back and up the stairs, then step outside again.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Easter_Eggs,_References,_and_Secrets']] },
+    { id: 'stranger', name: 'The stranger who can\'t be killed', kind: 'Easter egg', ch: 0,
+      gets: 'A passerby bullets can\'t stop. Turn away and they knock you dead with one punch.',
+      where: 'Badger R&D Tower, Key Lento', when: 'No chapter listed',
+      how: 'Take the hunting sniper rifle near the top and aim at people on the crosswalk to the east, about ten seconds each. One of them comes for you.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Easter_Eggs,_References,_and_Secrets']] },
+    { id: 'cowboy-hat', name: 'Genuine Cowboy Hat', kind: 'Clothes', ch: 2,
+      gets: 'A hat for Jason or Lucia.',
+      where: 'Yard sale at a blue house on the bend of Orchard Avenue, Port Gellhorn, north of the raceway', when: 'From Chapter 2, not there every day',
+      how: 'Pick the hat out of the guitar case and buy it.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/Easter_Eggs,_References,_and_Secrets']] },
+    { id: 'penumbra-ff', name: 'Maibatsu \'97 Penumbra FF', kind: 'Car', ch: 0,
+      gets: 'A one-off version of the car.',
+      where: 'A garage on Vespucci Island, Vice Beach', when: 'As soon as the map opens',
+      how: 'Free to take.',
+      src: [['IGN', 'https://www.ign.com/wikis/gta-6/How_to_Get_the_Maibatsu_97_Penumbra_FF']] },
     { id: 'luxury-watches', name: 'Luxury watches (34)', kind: 'Accessory', ch: 0,
       gets: 'Watches Jason and Lucia can wear.',
       where: 'Mostly houses and gang hideouts across Leonida', when: 'No chapter listed (some need the Snap Gun, Chapter 3)',
@@ -2493,7 +2559,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
   var U_GROUPS = [[0, 'Any chapter'], [1, 'Chapter 1'], [2, 'Chapter 2'], [3, 'Chapter 3'], [4, 'Chapter 4'], [5, 'Chapter 5'], [6, 'After the story'], ['x', 'Chapter not confirmed']];
   var TABS = {
     unlocks: { list: UNLOCKS, pre: 'u', num: 'U', title: 'Unlocks',
-      intro: 'Things the game keeps locked until you do something: tools, features, activities, weather, fences, free garages and cars. What you get, where, when and what triggers it, with no walkthroughs. Other sections link here. Tick <b>Got it</b> as you go.' },
+      intro: 'Things the game keeps locked until you do something: tools, features, activities, weather, fences, free garages and cars. What you get, where, when and what triggers it, with no walkthroughs. Other sections link here. Near a WAiNK scan, the controller pulses on the side it\'s on. Tick <b>Got it</b> as you go.' },
     fun: { list: FUN, pre: 'f', num: 'F', title: 'Fun Stuff',
       intro: 'Rare clothes, tattoos, one-off weapons and easter eggs: just for style or a laugh, with nothing that changes how you play (that goes in Unlocks). Tick <b>Got it</b> as you go.' }
   };
@@ -2568,7 +2634,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     [5, "Nagasaki Tormentor Street Blazer", "b", "Ambrosia", "In a shed", "nagasaki-tormentor-street-blazer", "", 0, "r", ""],
     [5, "Vapid Venomous Marshall", "c", "Hamlet", "Barn in Mount Kalaga National Park", "vapid-venomous-marshall-153", "", 0, "r", ""],
     [5, "Vapid Wyman's '67 Dominator Buggy", "c", "Watson Bay", "Reward from Wyman", "vapid-wyman-s-67-dominator-buggy", "ue", 0, "r", ""],
-    [6, "Buckingham Bourbon Windsor", "c", "Vice City", "At the Sound4Sound studio", "buckingham-bourbon-windsor", "", 0, "r", ""],
+    [6, "Buckingham Bourbon Windsor", "c", "Vice City", "At the Sound4Sound studio", "buckingham-bourbon-windsor", "", 0, "r", "Turn the engine off and listen: it plays two chords of the GTA III theme."],
     [6, "Declasse Blue Silk Walton", "c", "Vice City", "Rockridge parking lot", "declasse-blue-silk-walton", "", 0, "r", ""],
     [6, "Declasse Pink Gin Tulip", "c", "Vice City", "San4San garage in La Perle", "declasse-pink-gin-tulip", "", 0, "r", ""],
     [6, "Pegassi Charred Toros", "c", "Vice City", "House in La Perle by San4San", "pegassi-charred-toros", "", 0, "v", "Pre-upgraded, 6 slots. Unlike other Toros: no tracker, no key clone, and far cheaper to register. Matches a fully upgraded Toros. Gang out front."],
@@ -2787,7 +2853,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
   // [id, name, where, how you get it, spots, list price, Family Savings price, edition, story chapter (see chOk), conf, note]
   var GARAGES = [
     ['scuttlebutt', 'Scuttlebutt Drive', 'Key Lento', 'Free · finish Cal\'s five fishing dares', 1, 0, 0, '', 3, 'v', 'Comes with the Imponte Blazin\' Phoenix. The last lures don\'t open until Chapter 3.'],
-    ['gellhorn-station', 'Port Gellhorn Station', 'Port Gellhorn', 'Free · Chapter 2 story mission', 1, 0, 0, '', 2, 'v', ''],
+    ['gellhorn-station', 'Port Gellhorn Station', 'Port Gellhorn', 'Free · Chapter 2, Daily Driver', 1, 0, 0, '', 2, 'v', 'Also unlocks the Real Estate app.'],
     ['southside', 'Southside Storage', 'Salton · door code 1010', 'Free · find all five 1010 murals (Chapter 3, missable)', 1, 0, 0, '', 0, 'v', 'Comes with the 1010 Cheetah.'],
     ['del-rio', 'Del Rio Boulevard', 'La Perle, next to Auntie\'s Place · code 92665', 'Free · unlock Vanessa\'s laptop in your Chapter 3 apartment (missable)', 1, 0, 0, '', 3, 'v', 'Vanessa\'s Growler is inside.'],
     ['thompson', 'Thompson Court', 'Ocean Beach, south Vice Beach', 'Free · Chapter 4 story mission', 2, 0, 0, '', 4, 'v', ''],
@@ -2873,6 +2939,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     ['The Key Cloner looks like normal phone use, so bystanders don\'t react (the Slim Jim makes them call 911). Only the tracker, or the owner standing right there, sets things off.', 'r', null, 3],
     ['An **advanced tracker** reports the car\'s position to police unless you keep moving.', 'v'],
     ['**Impound:** your own car is impounded if you\'re arrested, or if you die while the police are after you. Die any other way (a crash, a gang shootout) and it isn\'t affected. Scooter Bros gets it back for a fee, or you can steal it back.', 'v'],
+    ['**Lost your car?** After *Just a Scratch*, call Joey and he brings it to you.', 'v'],
     ['You can\'t register or store aircraft.', 'v'],
     ['**Garage discount:** putting $100,000 into Family Savings (BuckMe) cuts garage prices by 20%. That money can\'t be withdrawn.', 'v'],
     ['Owning all 8 Real Estate garages earns the **Little Boxes** trophy; free and edition garages don\'t count.', 'v'],
@@ -2881,7 +2948,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
     ['**Armor by class:** off-road bumpers on trucks (Wasteland Off-Road, Port Gellhorn), bash bars front and rear on street cars and SUVs, a roll cage on supercars.', 'r'],
     ['**Check Standouts before registering a street car.** A Standout usually matches the base car once upgraded, and often skips the tracker and costs less to register.', 'r'],
     ['**Road-and-dirt SUV builds** (Toros and the like): fit the lift kit first, since it resets the wheels, then the Street Racing Setup wheel kit, then all-terrain or rally tires.', 'r'],
-    ['Standouts don\'t count toward 100%; for that, scan 200 base vehicles with WAiNK. The game tracks standouts under Progress › Vehicles › Standout, in the same 25 sets as below.', 'v']
+    ['Standouts don\'t count toward 100%; for that, scan 200 base vehicles with WAiNK and fence $100,000 worth of vehicles. The game tracks standouts under Progress › Vehicles › Standout, in the same 25 sets as below.', 'v']
   ];
   // Car buyers and their checklists (GTABoss money guide).
   var BUYERS = [
@@ -2891,6 +2958,7 @@ dl.u-f dt { font: 800 11px/2 var(--f-ui); letter-spacing: .08em; color: var(--pi
   ];
   var BUYER_NOTES = [
     ['Moses doesn\'t take large vehicles. His break is about two minutes; sleeping at a safehouse skips it.', 'r', null, 2],
+    ['In a stolen car, hover over Moses\' shop on the map to see its sale price and registration cost. Cars he texts you about pay extra.', 'v', null, 2],
     ['**Advanced-tracker cars** that aren\'t on the Wish List: Pay \'n\' Spray buys them after Randy\'s *¡Dale Mamba!* job.', 'v', null, 3],
     ['**Where to look for Randy\'s cars:** the luxury dealership near your house (clone a key and drive out through the glass), the dark-blue houses on the middle islands (rare cars and watches, about 1–2 hours to clear), and sports cars parked along Vice City Beach.', 'r', null, 3],
     ['**Two cars in one Randy run:** the tracker doesn\'t go off while your partner drives. Clone the tracked car, have your partner wait in it, get in your other car and tell them to follow. Take the wheel back only at Randy\'s door. It looks like a bug, so a patch may end it.', 'v', null, 3]

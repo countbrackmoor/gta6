@@ -3,6 +3,28 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.8.0] — 2026-12-23
+
+The rest of the IGN tip check (sections D and E). All of it is from IGN.
+
+### Added
+- Unlocks: **Permanent stat boosts (12)**, with a fold-out list of where each one is. Linked from Focus. The intro mentions the controller pulse near WAiNK scans.
+- Fun Stuff: Communications tower eggs, Jet ski rescue dog, Foggy Marbelle Hotel, The stranger who can't be killed, Genuine Cowboy Hat, Maibatsu '97 Penumbra FF.
+- Controls: waypoint to a nearby landmark. Driving: flip a car.
+- Focus: 30-second scouting timer, vehicle target spots, good deeds that train it.
+- Stealth: dogs. Gear: locker and looted weapons, Zombix and adrenaline limits.
+- Wanted: slap a caller's phone away; your partner fences their bag after a split. Criminal Profile: fistfights and pedestrians.
+- Robberies: asking the clerk again, reinforced doors, payday loan guards and clerks, ATM map icons and camera.
+- Money: quick Chapter 1 cash, Dunk's stashes, checking a fence's price on the map. Body: water plus an apple.
+- Garage: Moses' prices on the map, Joey's car delivery, the Bourbon Windsor's chime.
+
+### Changed
+- Fences: Tyrone's side missions raise what he pays, as Yasmani's do.
+- Garage: Port Gellhorn Station comes from *Daily Driver* and opens the Real Estate app; 100% also needs $100,000 worth of vehicles fenced.
+
+### Internal
+- Service worker cache `gta6-guide-4.8.0`.
+
 ## [4.7.0] — 2026-12-23
 
 Research pass over the open in-game checks. A line loses its Unverified tag only with two independent sources, IGN, or an in-game check behind it.
