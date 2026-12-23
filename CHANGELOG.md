@@ -3,6 +3,19 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.5.0] — 2026-12-23
+
+### Added
+- **Unlocks:** Meditation spots (all 9, plus the tutorial note), Wyman's Cars (all 15 wrecks, Ultimate Edition, Chapter 2), No Flusher tags and Andrew Node's Thrax (a 10-tag route, hideout code, Chapter 3).
+- **Fun Stuff:** Facial hair and makeup magazines (all 14), Peewees billboards (4, cap and T-shirt, free food), hidden playlists (5 posters, two stations).
+- Every new list has two sources.
+
+### Changed
+- Focus: 9 meditation spots plus the tutorial (was "10 spots"), with a link to the locations.
+- Garage: the Thrax note says any 10 of the 15 No Flusher tags.
+- Unlocks "When" lines now render italics (mission names showed raw asterisks).
+- Service worker cache `gta6-guide-4.5.0`.
+
 ## [4.4.1] — 2026-12-23
 
 ### Changed
