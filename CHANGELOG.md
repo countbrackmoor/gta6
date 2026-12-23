@@ -3,6 +3,20 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.6.1] — 2026-12-23
+
+### Changed
+- Unlocks › Meditation spots: 11 spots (was 9), with the tutorial and its Chapter 2 backup listed. The count to 18 is corrected; the old text added up to 19. Focus card matches.
+- Garage › Owning cars and Money › Wasted vs. Busted: your own car is impounded when you're arrested or die while the police are after you, not after any other death (checked in game).
+- Garage: advanced-tracker cars can be registered and sold at Pay 'n' Spray after Randy's Mamba GT delivery (Unverified). Replaces "around Chapter 4" and "no buyer yet".
+- Unlocks: Tyrone opens after *Here, Kitty Kitty*. Money › Fences: Donnie opens after *Coming Home* (IGN).
+
+### Fixed
+- ATMs: six unverified lines now show their Unverified tag.
+
+### Internal
+- Service worker cache `gta6-guide-4.6.1`.
+
 ## [4.6.0] — 2026-12-23
 
 ### Added
