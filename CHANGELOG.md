@@ -3,6 +3,14 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.8.2] — 2026-12-23
+
+### Changed
+- Loot & stash: the vehicle size line now says it's just a rule of thumb, and is shortened to three examples. The Kamacho's 6 bags are still listed in Garage.
+
+### Internal
+- Service worker cache `gta6-guide-4.8.2`.
+
 ## [4.8.1] — 2026-12-23
 
 ### Changed
