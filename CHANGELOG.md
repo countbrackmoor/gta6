@@ -3,6 +3,14 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.5.1] — 2026-12-23
+
+### Removed
+- Meditation spots: the note that sources differ on whether the Chapter 1 tutorial is missable.
+
+### Changed
+- Service worker cache `gta6-guide-4.5.1`.
+
 ## [4.5.0] — 2026-12-23
 
 ### Added
