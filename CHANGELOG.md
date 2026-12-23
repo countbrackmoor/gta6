@@ -3,6 +3,25 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.6.0] — 2026-12-23
+
+### Added
+- Money › Fences: pawn shops that buy collectibles (Avery Pawn, Hamlet Pawn, Buck's Jewelry & Pawn), Unverified (one source).
+- Sources: gta6heists.com, for fence rates and pawn shops.
+
+### Changed
+- Focus: which shots refund the meter, spelled out for all five Criminal Profile tiers (IGN).
+- Focus: "shows nearby enemies through walls"; the part about doors is gone.
+- Core controls: tapping D-pad Down brings up the HUD when it's set to Dynamic (checked in game). The time and loot value stay Unverified on their own line.
+- ATMs: the winch has its own line, with prices at four shops, and fits "some larger vehicles".
+- Money › Wasted vs. Busted: same costs for both; the difference is what happens to your car. Removed from Known conflicts.
+
+### Removed
+- Unverified tags on the fence rates, mugging, the luxury watches (except the one with no known location) and the tattoo magazines.
+
+### Internal
+- Service worker cache `gta6-guide-4.6.0`.
+
 ## [4.5.1] — 2026-12-23
 
 ### Removed
