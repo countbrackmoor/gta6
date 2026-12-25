@@ -3,6 +3,16 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [4.8.3] — 2026-12-25
+
+### Changed
+- Checked in game by Adam, Unverified tags removed: Photo Studio vs phone Gallery; re-press {l2} when Lock-On or Partial won't grab; the status readout shows the time; walking with the phone out; the sticky-bomb distraction; Focus boosts (showering, sleep, eye items) and a higher Focus stat.
+- Partner sync shot: now says to make sure you're both lined up with a clear shot (it's angle-sensitive).
+- Service worker cache `gta6-guide-4.8.3`.
+
+### Removed
+- Hand-to-hand: "stop attacking for a moment before you grab" (not true in game).
+
 ## [4.8.2] — 2026-12-23
 
 ### Changed
